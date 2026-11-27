@@ -1,0 +1,16 @@
+{
+  "name": "fever-parfum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FEVER PARFUMS (@fever.parfum) - Matcap 100 ml Niş & Afrodizyak Parfüm E-Ticaret Sitesi",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
