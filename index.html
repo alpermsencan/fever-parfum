@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FEVER PARFUMS | Matcap 100 ml Niş &amp; Afrodizyak Parfüm Koleksiyonu</title>
-  <meta name="description" content="FEVER PARFUMS — Beyaz porselen zarafeti ve 24 ayar altın dokunuşla sunulan Matcap 100 ml niş ve afrodizyak parfüm koleksiyonu. MATCAP ROUGE, MATCAP EROS, NARCOTIQUE ve GREEN SERIES. Dolap güvencesi ve @fever.parfum Instagram siparişi." />
-  <meta property="og:title" content="FEVER PARFUMS | Niş &amp; Afrodizyak Parfüm Koleksiyonu" />
-  <meta property="og:description" content="Matcap 100 ml kalıcı niş parfümler ve 2'li Gündüz + Gece Avantaj Setleri." />
+  <title>FEVER PARFUMS | 100 ml Niş &amp; Afrodizyak Parfüm Koleksiyonu</title>
+  <meta name="description" content="FEVER PARFUMS — Yüksek esans oranlı, uzun süre kalıcı 100 ml niş ve afrodizyak parfüm koleksiyonu. MATCAP ROUGE, MATCAP EROS, NARCOTIQUE ve GREEN SERIES. Hızlı sipariş ve WhatsApp koku danışmanlığı." />
+  <meta property="og:title" content="FEVER PARFUMS | 100 ml Niş &amp; Afrodizyak Parfüm Koleksiyonu" />
+  <meta property="og:description" content="Yüksek esanslı 100 ml afrodizyak niş parfümler ve 2'li Gündüz + Gece Avantaj Setleri." />
   <meta property="og:image" content="assets/images/v3-hero-collection.jpg" />
   <link rel="icon" type="image/jpeg" href="assets/images/v3-fever-logo.jpg" />
 
@@ -76,7 +76,6 @@
       overflow-x: hidden;
     }
 
-    /* 24K Metallic Gold Foil Strip */
     .gold-ribbon {
       background: var(--gold-ribbon);
       background-size: 200% 100%;
@@ -93,7 +92,6 @@
       background: linear-gradient(90deg, transparent 0%, #B88E26 15%, #F7E199 50%, #B88E26 85%, transparent 100%);
     }
 
-    /* 24K Metallic Gold Primary Button */
     .btn-gold {
       position: relative;
       overflow: hidden;
@@ -134,7 +132,6 @@
       transform: translateY(0);
     }
 
-    /* Porcelain & Gold Outline Button */
     .btn-porcelain-gold {
       background: linear-gradient(180deg, #FFFFFF 0%, #FAF5EB 100%);
       color: #241F1A;
@@ -150,7 +147,22 @@
       box-shadow: 0 10px 24px -10px rgba(184, 142, 38, 0.5);
     }
 
-    /* Luxury Porcelain Card */
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 24px -8px rgba(37, 211, 102, 0.48);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.04);
+      box-shadow: 0 14px 28px -8px rgba(37, 211, 102, 0.62);
+    }
+
     .porcelain-card {
       background: linear-gradient(180deg, #FFFFFF 0%, #FCF9F2 100%);
       border: 1px solid rgba(212, 175, 55, 0.32);
@@ -164,7 +176,6 @@
       box-shadow: 0 28px 60px -24px rgba(184, 142, 38, 0.28), 0 8px 24px -14px rgba(28, 23, 18, 0.12);
     }
 
-    /* Metallic Gold Text Accent (used strictly for small emblems/numbers) */
     .gold-metallic-badge {
       background: var(--gold-foil);
       color: #1A140B;
@@ -193,12 +204,10 @@
       animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
-    /* Custom subtle scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #F7F2E8; }
     ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #D4AF37, #A88022); border-radius: 999px; }
 
-    /* Active Thumbnail Ring */
     .thumb-active {
       border-color: #C59B27 !important;
       box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.35);
@@ -207,15 +216,15 @@
 </head>
 <body class="antialiased selection:bg-gold-200 selection:text-obsidian-900">
 
-  <!-- 24K GOLD FOIL ANNOUNCEMENT RIBBON -->
+  <!-- TOP ANNOUNCEMENT RIBBON -->
   <div class="gold-ribbon text-obsidian-900 text-[11px] sm:text-xs font-semibold tracking-[0.18em] uppercase py-2.5 px-4 text-center relative z-40 shadow-sm">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
-      <span id="announcementText">24K LÜKS SERİ • 100 ML MATCAP NİŞ &amp; AFRODİZYAK PARFÜMLER • 2'Lİ AVANTAJ SETLERİNDE ÖZEL FİYAT</span>
-      <a href="#duo-builder" class="underline underline-offset-4 decoration-obsidian-900/60 hover:decoration-obsidian-900 font-bold">Setini Oluştur &rarr;</a>
+      <span id="announcementText">100 ML YÜKSEK ESANSLI AFRODİZYAK NİŞ PARFÜMLER • 2'Lİ AVANTAJ SETLERİNDE ÖZEL FİYAT • AYNI GÜN HIZLI KARGO</span>
+      <a href="#hizli-siparis" class="underline underline-offset-4 decoration-obsidian-900/60 hover:decoration-obsidian-900 font-bold">Hızlı Sipariş Ver &rarr;</a>
     </div>
   </div>
 
-  <!-- STICKY PORCELAIN HEADER -->
+  <!-- STICKY HEADER -->
   <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-gold-400/30 shadow-[0_6px_24px_-16px_rgba(28,23,18,0.12)]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
@@ -231,31 +240,31 @@
         </a>
 
         <!-- Desktop Navigation -->
-        <nav class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-[0.18em] uppercase text-obsidian-700">
+        <nav class="hidden lg:flex items-center gap-7 text-xs font-semibold tracking-[0.16em] uppercase text-obsidian-700">
           <a href="#koleksiyon" class="hover:text-gold-600 transition-colors">Koleksiyon</a>
           <a href="#duo-builder" class="hover:text-gold-600 transition-colors">2'li Avantaj Seti</a>
-          <a href="#imza-standart" class="hover:text-gold-600 transition-colors">Atölye &amp; Kalite</a>
-          <a href="#siparis-kanallari" class="hover:text-gold-600 transition-colors">Dolap &amp; Instagram</a>
+          <a href="#hizli-siparis" class="hover:text-gold-600 transition-colors">Hızlı Sipariş</a>
+          <a href="#imza-standart" class="hover:text-gold-600 transition-colors">Koku &amp; Kalıcılık</a>
         </nav>
 
-        <!-- Actions: Admin, Instagram, Cart -->
-        <div class="flex items-center gap-2.5 sm:gap-3">
-          <button id="openAdminBtn" type="button" title="Fiyat &amp; Link Yönetim Paneli"
+        <!-- Actions: Account/Auth, Admin, Cart -->
+        <div class="flex items-center gap-2 sm:gap-2.5">
+          <button id="openAccountBtn" type="button"
+            class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-full border border-gold-400/45 bg-white hover:bg-porcelain-200 text-obsidian-800 text-[11px] font-semibold tracking-wider uppercase transition-all">
+            <svg class="w-3.5 h-3.5 text-gold-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+            </svg>
+            <span id="headerAccountLabel" class="hidden sm:inline">Üyelik</span>
+          </button>
+
+          <button id="openAdminBtn" type="button" title="Fiyat &amp; Mağaza Yönetim Paneli"
             class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-gold-400/45 bg-porcelain-100 hover:bg-porcelain-200 text-obsidian-800 text-[11px] font-semibold tracking-wider uppercase transition-all">
             <svg class="w-3.5 h-3.5 text-gold-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
             </svg>
-            <span class="hidden sm:inline">Yönetim</span>
+            <span class="hidden md:inline">Yönetim</span>
           </button>
-
-          <a id="headerInstagramLink" href="https://instagram.com/fever.parfum" target="_blank" rel="noopener noreferrer"
-            class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-gold-400/45 bg-white hover:bg-porcelain-200 text-obsidian-800 text-[11px] font-semibold tracking-wider uppercase transition-all">
-            <svg class="w-3.5 h-3.5 text-gold-600" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-            </svg>
-            <span id="headerIgHandle">@fever.parfum</span>
-          </a>
 
           <button id="openCartBtn" type="button"
             class="btn-gold inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-[11px]">
@@ -273,17 +282,16 @@
 
   <!-- HERO SECTION -->
   <section id="top" class="relative overflow-hidden pt-10 pb-16 lg:pt-16 lg:pb-24">
-    <!-- Soft Warm Gold Ambient Radial -->
     <div class="pointer-events-none absolute -top-24 right-0 w-[520px] h-[520px] rounded-full bg-gold-200/25 blur-3xl"></div>
     <div class="pointer-events-none absolute bottom-0 -left-24 w-[420px] h-[420px] rounded-full bg-porcelain-300/50 blur-3xl"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        <!-- Left Copy -->
+        <!-- Left Copy: Purely Fragrance, Notes & Aphrodisiac Focus -->
         <div class="lg:col-span-5 animate-fade-up">
           <div class="inline-flex items-center gap-2.5 text-[11px] font-semibold tracking-[0.28em] uppercase text-gold-600 mb-5">
             <span class="w-8 h-[1px] bg-gold-500"></span>
-            <span>Matcap 100 ML • Extrait Kalıcılığı</span>
+            <span>100 ML • Yoğun Esans &amp; Afrodizyak Seri</span>
           </div>
 
           <h1 class="font-display text-4xl sm:text-5xl lg:text-[52px] font-semibold leading-[1.12] tracking-[0.04em] text-obsidian-900">
@@ -292,22 +300,22 @@
           </h1>
 
           <p class="mt-6 text-base sm:text-[17px] leading-relaxed text-obsidian-700 font-light">
-            FEVER PARFUMS, beyaz porselen zarafeti ve 24 ayar altın varak işçiliğiyle seçkin koku mirasını birleştirir. Yüksek esans oranlı 4 ikonik 100 ml şişe, gün boyu süren baş döndürücü bir aura sunar.
+            FEVER PARFUMS, yüksek esans yoğunluğuna sahip 4 seçkin 100 ml niş parfümüyle teninizde saatlerce süren hipnotik ve afrodizyak bir iz bırakır. Safran, amber, beyaz misk, tonka ve ud notalarının güçlü uyumuyla girdiğiniz her ortamda kokunuzla fark yaratın.
           </p>
 
           <!-- Key Highlights -->
           <div class="mt-8 grid grid-cols-3 gap-4 py-5 border-y border-gold-400/30">
             <div>
               <p class="font-display text-xl sm:text-2xl font-bold text-obsidian-900">100 ml</p>
-              <p class="text-[11px] tracking-wider uppercase text-obsidian-500 mt-0.5">Matcap Şişe</p>
+              <p class="text-[11px] tracking-wider uppercase text-obsidian-500 mt-0.5">Özel Seri</p>
             </div>
             <div>
-              <p class="font-display text-xl sm:text-2xl font-bold text-obsidian-900">12-24s</p>
+              <p class="font-display text-xl sm:text-2xl font-bold text-obsidian-900">24-48s</p>
               <p class="text-[11px] tracking-wider uppercase text-obsidian-500 mt-0.5">Yüksek Kalıcılık</p>
             </div>
             <div>
               <p class="font-display text-xl sm:text-2xl font-bold text-obsidian-900">4 İkon</p>
-              <p class="text-[11px] tracking-wider uppercase text-obsidian-500 mt-0.5">Niş &amp; Afrodizyak</p>
+              <p class="text-[11px] tracking-wider uppercase text-obsidian-500 mt-0.5">Afrodizyak Koku</p>
             </div>
           </div>
 
@@ -319,28 +327,27 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </a>
-            <a href="#duo-builder" class="btn-porcelain-gold px-6 py-4 rounded-full text-xs font-semibold tracking-[0.14em] uppercase inline-flex items-center gap-2">
-              <span>2'li Set Oluştur</span>
+            <a href="#hizli-siparis" class="btn-porcelain-gold px-6 py-4 rounded-full text-xs font-semibold tracking-[0.14em] uppercase inline-flex items-center gap-2">
+              <span>Hızlı Sipariş Ver</span>
               <span class="text-gold-600">&rarr;</span>
             </a>
           </div>
         </div>
 
-        <!-- Right Visual Showcase -->
+        <!-- Right Visual Showcase (Untouched v3 visuals) -->
         <div class="lg:col-span-7 animate-fade-up" style="animation-delay: 0.12s;">
           <div class="relative p-3 sm:p-4 rounded-[28px] bg-white border border-gold-400/45 shadow-porcelain">
             <div class="relative rounded-[20px] overflow-hidden aspect-[16/10] bg-porcelain-100">
               <img src="assets/images/v3-hero-collection.jpg" alt="FEVER PARFUMS 100 ml 4'lü Niş Koleksiyon" class="w-full h-full object-cover" />
-              <!-- Elegant Bottom Gold Foil Caption -->
               <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-obsidian-900/80 via-obsidian-900/35 to-transparent p-5 sm:p-6 flex flex-wrap items-end justify-between gap-3">
                 <div>
-                  <p class="text-[10px] tracking-[0.28em] uppercase text-gold-200 font-semibold">FEVER PARFUMS • SIGNATURE LINE</p>
+                  <p class="text-[10px] tracking-[0.28em] uppercase text-gold-200 font-semibold">FEVER PARFUMS • 100 ML SIGNATURE LINE</p>
                   <p class="font-display text-white text-base sm:text-lg tracking-[0.1em] mt-0.5">ROUGE • EROS • NARCOTIQUE • GREEN SERIES</p>
                 </div>
-                <a id="heroDolapLink" href="https://dolap.com" target="_blank" rel="noopener noreferrer"
+                <button type="button" onclick="openWhatsAppChat('Merhaba FEVER PARFUMS, 100 ml parfüm koleksiyonunuz hakkında bilgi ve öneri almak istiyorum.')"
                   class="gold-metallic-badge px-4 py-2 rounded-full text-[10px] font-bold tracking-[0.16em] uppercase hover:brightness-105 transition">
-                  Dolap Mağazası &nearr;
-                </a>
+                  WhatsApp Danışma &nearr;
+                </button>
               </div>
             </div>
           </div>
@@ -349,7 +356,7 @@
     </div>
   </section>
 
-  <!-- 24K GOLD DIVIDER STRIP -->
+  <!-- GOLD DIVIDER STRIP -->
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="gold-hairline-thick"></div>
   </div>
@@ -357,15 +364,14 @@
   <!-- COLLECTION SECTION -->
   <section id="koleksiyon" class="py-16 lg:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Section Heading -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
         <div>
-          <p class="text-[11px] font-semibold tracking-[0.28em] uppercase text-gold-600 mb-2">Matcap 100 ML Serisi</p>
+          <p class="text-[11px] font-semibold tracking-[0.28em] uppercase text-gold-600 mb-2">100 ML Özel Seri</p>
           <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-[0.06em] text-obsidian-900">
             İmza Parfüm Koleksiyonu
           </h2>
           <p class="mt-2.5 text-sm sm:text-base text-obsidian-500 max-w-2xl">
-            Her şişenin üzerindeki küçük fotoğraflara tıklayarak stüdyo çekimi, kutu ve nota kompozisyonlarını inceleyebilir; detaylı analiz penceresinde kalıcılık ve afrodizyak profilini görüntüleyebilirsiniz.
+            Yüksek esans oranlı 100 ml afrodizyak kokularımızı yakından inceleyin; detaylı analiz penceresinde koku piramidini, kalıcılık ve yayılım değerlerini görün ve anında sipariş oluşturun.
           </p>
         </div>
 
@@ -389,7 +395,6 @@
   <section id="duo-builder" class="py-16 lg:py-24 relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="rounded-[32px] bg-white border border-gold-400/50 shadow-porcelain overflow-hidden">
-        <!-- Top Gold Foil Banner -->
         <div class="gold-ribbon px-6 py-4 flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-center gap-3">
             <span class="w-7 h-7 rounded-full bg-obsidian-900 text-gold-200 font-display text-xs font-bold inline-flex items-center justify-center">2X</span>
@@ -404,60 +409,47 @@
 
         <div class="p-6 sm:p-10 lg:p-12">
           <div class="grid lg:grid-cols-12 gap-10 items-start">
-            <!-- Step 1 & Step 2 Selectors -->
             <div class="lg:col-span-8 space-y-9">
-              <!-- Step 1: Day Signature -->
+              <!-- Step 1 -->
               <div>
-                <div class="flex items-center justify-between gap-2 mb-4">
-                  <div class="flex items-center gap-3">
-                    <span class="gold-metallic-badge w-8 h-8 rounded-full inline-flex items-center justify-center font-display text-xs font-bold">01</span>
-                    <div>
-                      <h3 class="font-display text-lg sm:text-xl font-semibold text-obsidian-900 tracking-wide">Gündüz İmzanı Seç</h3>
-                      <p class="text-xs text-obsidian-500">Ferah, temiz ve gün boyu dikkat çeken başlangıç (Önerilen: MATCAP EROS veya NARCOTIQUE)</p>
-                    </div>
+                <div class="flex items-center gap-3 mb-4">
+                  <span class="gold-metallic-badge w-8 h-8 rounded-full inline-flex items-center justify-center font-display text-xs font-bold">01</span>
+                  <div>
+                    <h3 class="font-display text-lg sm:text-xl font-semibold text-obsidian-900 tracking-wide">Gündüz İmzanı Seç (100 ml)</h3>
+                    <p class="text-xs text-obsidian-500">Ferah, temiz ve gün boyu dikkat çeken başlangıç (Önerilen: MATCAP EROS veya NARCOTIQUE)</p>
                   </div>
                 </div>
-                <div id="duoDayOptions" class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
-                  <!-- Rendered by JS -->
-                </div>
+                <div id="duoDayOptions" class="grid grid-cols-2 sm:grid-cols-4 gap-3.5"></div>
               </div>
 
               <div class="gold-hairline"></div>
 
-              <!-- Step 2: Night Signature -->
+              <!-- Step 2 -->
               <div>
-                <div class="flex items-center justify-between gap-2 mb-4">
-                  <div class="flex items-center gap-3">
-                    <span class="gold-metallic-badge w-8 h-8 rounded-full inline-flex items-center justify-center font-display text-xs font-bold">02</span>
-                    <div>
-                      <h3 class="font-display text-lg sm:text-xl font-semibold text-obsidian-900 tracking-wide">Gece İmzanı Seç</h3>
-                      <p class="text-xs text-obsidian-500">Yoğun, gizemli ve afrodizyak gece çekiciliği (Önerilen: MATCAP ROUGE veya GREEN SERIES)</p>
-                    </div>
+                <div class="flex items-center gap-3 mb-4">
+                  <span class="gold-metallic-badge w-8 h-8 rounded-full inline-flex items-center justify-center font-display text-xs font-bold">02</span>
+                  <div>
+                    <h3 class="font-display text-lg sm:text-xl font-semibold text-obsidian-900 tracking-wide">Gece İmzanı Seç (100 ml)</h3>
+                    <p class="text-xs text-obsidian-500">Yoğun, gizemli ve afrodizyak gece çekiciliği (Önerilen: MATCAP ROUGE veya GREEN SERIES)</p>
                   </div>
                 </div>
-                <div id="duoNightOptions" class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
-                  <!-- Rendered by JS -->
-                </div>
+                <div id="duoNightOptions" class="grid grid-cols-2 sm:grid-cols-4 gap-3.5"></div>
               </div>
             </div>
 
-            <!-- Right: Live Duo Summary Box -->
+            <!-- Right Summary Box -->
             <div class="lg:col-span-4">
               <div class="rounded-3xl bg-porcelain-100 border border-gold-400/55 p-6 sm:p-7 shadow-gold-soft sticky top-28">
                 <p class="text-[10px] font-bold tracking-[0.26em] uppercase text-gold-600">Seçilen 2'li Set</p>
                 <h4 class="font-display text-xl font-semibold text-obsidian-900 mt-1">Gündüz + Gece Koleksiyonu</h4>
 
-                <!-- Dual Mini Preview -->
-                <div class="mt-5 grid grid-cols-2 gap-3" id="duoPreviewCards">
-                  <!-- Rendered by JS -->
-                </div>
+                <div class="mt-5 grid grid-cols-2 gap-3" id="duoPreviewCards"></div>
 
                 <div class="gold-hairline my-5"></div>
 
-                <!-- Pricing Breakdown -->
                 <div class="space-y-2 text-sm">
                   <div class="flex justify-between text-obsidian-500">
-                    <span>2 Adet 100 ml Liste Toplamı</span>
+                    <span>2 × 100 ml Liste Toplamı</span>
                     <span id="duoRegularPrice" class="line-through">0 TL</span>
                   </div>
                   <div class="flex justify-between text-emerald-700 font-semibold">
@@ -470,17 +462,19 @@
                   </div>
                 </div>
 
-                <!-- Duo Actions -->
                 <div class="mt-6 space-y-2.5">
                   <button id="addDuoToCartBtn" type="button" class="btn-gold w-full py-3.5 px-5 rounded-full text-xs">
                     2'li Seti Sepete Ekle
                   </button>
-                  <button id="copyDuoDmBtn" type="button" class="btn-porcelain-gold w-full py-3 px-5 rounded-full text-[11px] font-semibold tracking-[0.14em] uppercase">
-                    Seti Instagram DM İçin Kopyala
+                  <button id="wpDuoOrderBtn" type="button" class="btn-whatsapp w-full py-3 px-5 rounded-full text-[11px] inline-flex items-center justify-center gap-2">
+                    <span>WhatsApp ile Set Sipariş Et</span>
+                  </button>
+                  <button id="copyDuoDmBtn" type="button" class="btn-porcelain-gold w-full py-2.5 px-5 rounded-full text-[10px] font-semibold tracking-[0.14em] uppercase">
+                    Instagram DM İçin Kopyala
                   </button>
                 </div>
                 <p class="mt-3.5 text-[11px] text-center text-obsidian-500">
-                  2 × 100 ml orijinal korumalı kutu • Dolap güvencesi veya @fever.parfum DM ile hızlı sipariş.
+                  2 × 100 ml jelatinli orijinal kutu • Ücretsiz &amp; korumalı kargo avantajı.
                 </p>
               </div>
             </div>
@@ -490,12 +484,12 @@
     </div>
   </section>
 
-  <!-- ATELIER / QUALITY STANDARDS -->
+  <!-- KOKU & AFRODİZYAK STANDARTLARI -->
   <section id="imza-standart" class="py-14 lg:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-12">
-        <p class="text-[11px] font-semibold tracking-[0.28em] uppercase text-gold-600">FEVER PARFUMS Standardı</p>
-        <h2 class="font-display text-3xl font-semibold text-obsidian-900 mt-2 tracking-wide">Neden Matcap 100 ml Serisi?</h2>
+        <p class="text-[11px] font-semibold tracking-[0.28em] uppercase text-gold-600">Koku &amp; Esans Kalitesi</p>
+        <h2 class="font-display text-3xl font-semibold text-obsidian-900 mt-2 tracking-wide">Neden FEVER 100 ml Afrodizyak Seri?</h2>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -504,62 +498,148 @@
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
           </div>
           <h3 class="font-display text-base font-semibold text-obsidian-900">Yüksek Esans Yoğunluğu</h3>
-          <p class="mt-2 text-xs leading-relaxed text-obsidian-500">Ten ve kıyafet üzerinde uzun saatler boyunca katmanlı olarak açılan rafine niş esans formülasyonu.</p>
+          <p class="mt-2 text-xs leading-relaxed text-obsidian-500">Ten ve kıyafet üzerinde 24-48 saate varan kalıcılık sunan, katmanlı olarak açılan seçkin niş esans formülasyonu.</p>
         </div>
 
         <div class="porcelain-card rounded-2xl p-6">
           <div class="w-11 h-11 rounded-full gold-metallic-badge inline-flex items-center justify-center mb-4">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
           </div>
-          <h3 class="font-display text-base font-semibold text-obsidian-900">Afrodizyak İz &amp; Yayılım</h3>
-          <p class="mt-2 text-xs leading-relaxed text-obsidian-500">Amber, misk, tonka ve ud gibi sıcak çekim notalarıyla bulunduğunuz ortamda unutulmaz bir imza bırakır.</p>
+          <h3 class="font-display text-base font-semibold text-obsidian-900">Güçlü Afrodizyak Etki</h3>
+          <p class="mt-2 text-xs leading-relaxed text-obsidian-500">Safran, amber, beyaz misk, tonka fasulyesi ve ud notalarıyla karşı konulmaz, akılda kalıcı bir çekim alanı yaratır.</p>
         </div>
 
         <div class="porcelain-card rounded-2xl p-6">
           <div class="w-11 h-11 rounded-full gold-metallic-badge inline-flex items-center justify-center mb-4">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
           </div>
-          <h3 class="font-display text-base font-semibold text-obsidian-900">Dolap Alıcı Güvencesi</h3>
-          <p class="mt-2 text-xs leading-relaxed text-obsidian-500">Tüm siparişleriniz Dolap uygulaması koruması, güvenli ödeme ve özenli patpatlı kargo paketlemesiyle ulaşır.</p>
+          <h3 class="font-display text-base font-semibold text-obsidian-900">Güvenli &amp; Hızlı Teslimat</h3>
+          <p class="mt-2 text-xs leading-relaxed text-obsidian-500">100 ml sıfır jelatinli ambalajında, darbeye dayanıklı özel kargo koruyucusuyla aynı gün güvenle kargolanır.</p>
         </div>
 
         <div class="porcelain-card rounded-2xl p-6">
           <div class="w-11 h-11 rounded-full gold-metallic-badge inline-flex items-center justify-center mb-4">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
           </div>
-          <h3 class="font-display text-base font-semibold text-obsidian-900">Birebir Koku Danışmanlığı</h3>
-          <p class="mt-2 text-xs leading-relaxed text-obsidian-500">Tarzınıza en uygun parfümü veya 2'li seti seçmek için Instagram <span class="font-semibold text-obsidian-900">@fever.parfum</span> üzerinden anında ulaşın.</p>
+          <h3 class="font-display text-base font-semibold text-obsidian-900">WhatsApp Koku Danışmanlığı</h3>
+          <p class="mt-2 text-xs leading-relaxed text-obsidian-500">Teninize ve tarzınıza en uygun 100 ml kokuyu birlikte seçmek için WhatsApp veya <span class="font-semibold text-obsidian-900">@fever.parfum</span> üzerinden anında yazın.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ORDER CHANNELS: DOLAP + INSTAGRAM DM -->
-  <section id="siparis-kanallari" class="py-12 pb-20">
+  <!-- HIZLI SİPARİŞ OLUŞTURMA & WHATSAPP CANLI SOHBET -->
+  <section id="hizli-siparis" class="py-12 pb-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="rounded-[28px] bg-white border border-gold-400/45 p-8 sm:p-12 shadow-porcelain relative overflow-hidden">
-        <div class="gold-hairline-thick absolute top-0 inset-x-0"></div>
-        <div class="grid lg:grid-cols-12 gap-8 items-center">
-          <div class="lg:col-span-7">
-            <p class="text-[11px] font-semibold tracking-[0.28em] uppercase text-gold-600">Hızlı &amp; Güvenli Sipariş</p>
-            <h2 class="font-display text-2xl sm:text-3xl font-semibold text-obsidian-900 mt-2">
-              Dolap Üzerinden Güvenle Alın veya Instagram DM ile Sipariş Verin
+      <div class="rounded-[32px] bg-white border border-gold-400/50 shadow-porcelain overflow-hidden">
+        <div class="gold-hairline-thick"></div>
+        <div class="grid lg:grid-cols-12">
+          <!-- Left: 30-Second Quick Order Form -->
+          <div class="lg:col-span-7 p-7 sm:p-10 lg:p-12 border-b lg:border-b-0 lg:border-r border-gold-400/25">
+            <p class="text-[11px] font-semibold tracking-[0.28em] uppercase text-gold-600">Üyeliksiz veya Üyelikli</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold text-obsidian-900 mt-1.5">
+              30 Saniyede Hızlı Sipariş Oluştur
             </h2>
-            <p class="mt-3 text-sm text-obsidian-600 leading-relaxed">
-              Sepetinizi hazırladıktan sonra tek tıkla düzenli sipariş metninizi kopyalayıp <strong class="text-obsidian-900">@fever.parfum</strong> Instagram hesabımıza yapıştırabilir ya da doğrudan Dolap mağazamızdan güvenle satın alabilirsiniz.
+            <p class="mt-2 text-sm text-obsidian-500">
+              İstediğiniz 100 ml parfümü veya 2'li avantaj setini seçip bilgilerinizi girin; siparişiniz anında oluşturulsun ve WhatsApp üzerinden tek tıkla onaylansın.
             </p>
+
+            <form id="quickOrderForm" class="mt-6 space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-obsidian-700 mb-1.5">Ürün / Set Seçimi *</label>
+                  <select id="qoProduct" required class="w-full rounded-xl border border-gold-400/45 bg-porcelain-100 px-3.5 py-3 text-sm text-obsidian-900 focus:outline-none focus:border-gold-600">
+                    <!-- Populated by JS -->
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-obsidian-700 mb-1.5">Adet &amp; Ödeme Yöntemi *</label>
+                  <div class="grid grid-cols-3 gap-2">
+                    <input id="qoQty" type="number" min="1" max="10" value="1" required class="rounded-xl border border-gold-400/45 bg-porcelain-100 px-3 py-3 text-sm text-center font-semibold focus:outline-none focus:border-gold-600" />
+                    <select id="qoPayment" class="col-span-2 rounded-xl border border-gold-400/45 bg-porcelain-100 px-3 py-3 text-xs sm:text-sm text-obsidian-900 focus:outline-none focus:border-gold-600">
+                      <option value="Kapıda Ödeme (Nakit / Kart)">Kapıda Ödeme</option>
+                      <option value="Havale / EFT">Havale / EFT</option>
+                      <option value="WhatsApp Onaylı Ödeme">WhatsApp Onaylı</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-obsidian-700 mb-1.5">Ad Soyad *</label>
+                  <input id="qoName" type="text" required placeholder="Örn: Ahmet Yılmaz" class="w-full rounded-xl border border-gold-400/45 bg-white px-3.5 py-3 text-sm focus:outline-none focus:border-gold-600" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-obsidian-700 mb-1.5">Telefon (WhatsApp) *</label>
+                  <input id="qoPhone" type="tel" required placeholder="05XX XXX XX XX" class="w-full rounded-xl border border-gold-400/45 bg-white px-3.5 py-3 text-sm focus:outline-none focus:border-gold-600" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-obsidian-700 mb-1.5">Teslimat Adresi (İl / İlçe / Açık Adres) *</label>
+                <textarea id="qoAddress" rows="2" required placeholder="Mahalle, sokak, bina/daire no, ilçe / il..." class="w-full rounded-xl border border-gold-400/45 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <div>
+                  <span class="block text-[11px] uppercase tracking-wider text-obsidian-500">Tahmini Tutar</span>
+                  <span id="qoTotalPreview" class="font-display text-2xl font-bold text-obsidian-900">0 TL</span>
+                </div>
+                <button type="submit" class="btn-gold px-7 py-4 rounded-full text-xs">
+                  Hızlı Siparişi Oluştur &rarr;
+                </button>
+              </div>
+            </form>
           </div>
-          <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3">
-            <a id="ctaDolapLink" href="https://dolap.com" target="_blank" rel="noopener noreferrer"
-              class="btn-gold py-4 px-6 rounded-full text-xs text-center inline-flex items-center justify-center gap-2">
-              <span>Dolap Mağazasına Git</span>
-              <span>&nearr;</span>
-            </a>
-            <a id="ctaInstagramLink" href="https://instagram.com/fever.parfum" target="_blank" rel="noopener noreferrer"
-              class="btn-porcelain-gold py-4 px-6 rounded-full text-xs font-semibold tracking-[0.14em] uppercase text-center inline-flex items-center justify-center gap-2">
-              <span>Instagram @fever.parfum</span>
-              <span>&nearr;</span>
-            </a>
+
+          <!-- Right: WhatsApp Live Chat & Direct Channels -->
+          <div class="lg:col-span-5 p-7 sm:p-10 lg:p-12 bg-porcelain-100 flex flex-col justify-between gap-6">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold tracking-widest uppercase">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span>WhatsApp Destek Aktif</span>
+              </div>
+              <h3 class="font-display text-2xl font-semibold text-obsidian-900 mt-4">
+                WhatsApp Canlı Sohbet &amp; Koku Danışmanlığı
+              </h3>
+              <p class="mt-3 text-sm text-obsidian-600 leading-relaxed">
+                Hangi afrodizyak notanın teninize daha çok yakışacağına karar veremediniz mi? Koku uzmanımızla WhatsApp üzerinden anında sohbet edin, 2'li set önerisi alın veya siparişinizi sohbetten tamamlayın.
+              </p>
+
+              <!-- Quick WhatsApp Message Presets -->
+              <div class="mt-5 space-y-2">
+                <p class="text-[10px] font-bold tracking-[0.2em] uppercase text-gold-600">Hızlı Sohbet Konuları</p>
+                <button type="button" onclick="openWhatsAppChat('Merhaba FEVER PARFUMS, tenime uygun kalıcı afrodizyak koku önerisi alabilir miyim?')"
+                  class="w-full text-left px-4 py-2.5 rounded-xl bg-white border border-gold-400/35 hover:border-gold-500 text-xs font-medium text-obsidian-800 transition flex items-center justify-between">
+                  <span>"Tenime uygun koku önerisi alabilir miyim?"</span>
+                  <span class="text-emerald-600 font-bold">&rarr;</span>
+                </button>
+                <button type="button" onclick="openWhatsAppChat('Merhaba FEVER PARFUMS, 2\'li Gündüz + Gece Avantaj Seti sipariş etmek istiyorum.')"
+                  class="w-full text-left px-4 py-2.5 rounded-xl bg-white border border-gold-400/35 hover:border-gold-500 text-xs font-medium text-obsidian-800 transition flex items-center justify-between">
+                  <span>"2'li Avantaj Seti sipariş etmek istiyorum"</span>
+                  <span class="text-emerald-600 font-bold">&rarr;</span>
+                </button>
+                <button type="button" onclick="openWhatsAppChat('Merhaba FEVER PARFUMS, kargo ve teslimat süreci hakkında bilgi alabilir miyim?')"
+                  class="w-full text-left px-4 py-2.5 rounded-xl bg-white border border-gold-400/35 hover:border-gold-500 text-xs font-medium text-obsidian-800 transition flex items-center justify-between">
+                  <span>"Kargo ve teslimat süreci hakkında bilgi"</span>
+                  <span class="text-emerald-600 font-bold">&rarr;</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-2.5 pt-4 border-t border-gold-400/30">
+              <button type="button" onclick="openWhatsAppChat('Merhaba FEVER PARFUMS, 100 ml parfüm koleksiyonunuz hakkında bilgi almak istiyorum.')"
+                class="btn-whatsapp w-full py-4 px-6 rounded-full text-xs inline-flex items-center justify-center gap-2.5">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 21.5l4.432-.872A9.956 9.956 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+                <span>WhatsApp Sohbeti Başlat</span>
+              </button>
+              <a id="ctaInstagramLink" href="https://instagram.com/fever.parfum" target="_blank" rel="noopener noreferrer"
+                class="btn-porcelain-gold w-full py-3.5 px-6 rounded-full text-xs font-semibold tracking-[0.14em] uppercase text-center inline-flex items-center justify-center gap-2">
+                <span>Instagram @fever.parfum</span>
+                <span>&nearr;</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -574,21 +654,31 @@
           <img src="assets/images/v3-fever-logo.jpg" alt="FEVER PARFUMS" class="w-11 h-11 rounded-full object-cover border border-gold-400/60" />
           <div>
             <p class="font-display text-lg font-bold tracking-[0.22em] text-obsidian-900">FEVER PARFUMS</p>
-            <p class="text-[11px] tracking-[0.18em] uppercase text-obsidian-500">Matcap 100 ml • Niş &amp; Afrodizyak Koleksiyonu</p>
+            <p class="text-[11px] tracking-[0.18em] uppercase text-obsidian-500">100 ml Niş &amp; Afrodizyak Parfüm E-Ticaret Mağazası</p>
           </div>
         </div>
         <div class="flex flex-wrap items-center justify-center gap-5 text-xs font-medium text-obsidian-600">
           <a href="#koleksiyon" class="hover:text-gold-600">Koleksiyon</a>
           <a href="#duo-builder" class="hover:text-gold-600">2'li Avantaj Seti</a>
-          <button type="button" onclick="openAdminModal()" class="hover:text-gold-600 underline underline-offset-4">Fiyat / Link Güncelleme Paneli</button>
+          <a href="#hizli-siparis" class="hover:text-gold-600">Hızlı Sipariş</a>
+          <button type="button" onclick="openAccountModal()" class="hover:text-gold-600">Üyelik / Hesabım</button>
+          <button type="button" onclick="openAdminModal()" class="hover:text-gold-600 underline underline-offset-4">Mağaza Yönetimi</button>
         </div>
       </div>
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-obsidian-500">
         <p>&copy; <span id="currentYear"></span> FEVER PARFUMS (<span id="footerIgHandle">@fever.parfum</span>). Tüm hakları saklıdır.</p>
-        <p>Beyaz Porselen &amp; 24K Altın Varak Koleksiyon Sunumu</p>
+        <p>100 ml Yüksek Esanslı Afrodizyak Niş Koleksiyon</p>
       </div>
     </div>
   </footer>
+
+  <!-- FLOATING WHATSAPP CHAT BUTTON -->
+  <button type="button" onclick="openWhatsAppChat('Merhaba FEVER PARFUMS, parfümleriniz hakkında bilgi ve sipariş desteği almak istiyorum.')"
+    title="WhatsApp Canlı Sohbet"
+    class="fixed bottom-5 right-5 z-40 btn-whatsapp rounded-full pl-4 pr-5 py-3 shadow-2xl inline-flex items-center gap-2.5 text-xs">
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 21.5l4.432-.872A9.956 9.956 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+    <span class="hidden sm:inline">WhatsApp Sohbet</span>
+  </button>
 
   <!-- ==================== PRODUCT DETAIL MODAL ==================== -->
   <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-obsidian-900/65 backdrop-blur-sm">
@@ -598,10 +688,7 @@
         class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 border border-gold-400/50 text-obsidian-900 hover:bg-porcelain-200 inline-flex items-center justify-center transition">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
       </button>
-
-      <div id="productModalBody" class="p-6 sm:p-8 lg:p-10">
-        <!-- Rendered by JS -->
-      </div>
+      <div id="productModalBody" class="p-6 sm:p-8 lg:p-10"></div>
     </div>
   </div>
 
@@ -621,45 +708,91 @@
         </button>
       </div>
 
-      <!-- Cart Items -->
-      <div id="cartItemsContainer" class="flex-1 overflow-y-auto px-6 py-5 space-y-4">
-        <!-- Rendered by JS -->
+      <!-- Free Shipping Progress Bar -->
+      <div class="px-6 py-3 bg-porcelain-100 border-b border-gold-400/25">
+        <div class="flex items-center justify-between text-[11px] font-semibold text-obsidian-700 mb-1.5">
+          <span id="shippingStatusText">Ücretsiz kargo için 1.000 TL'ye tamamlayın</span>
+          <span id="shippingPctText" class="text-gold-600">0%</span>
+        </div>
+        <div class="h-1.5 w-full rounded-full bg-porcelain-300 overflow-hidden">
+          <div id="shippingProgressBar" class="gold-progress-fill h-full rounded-full" style="width:0%"></div>
+        </div>
       </div>
+
+      <!-- Cart Items -->
+      <div id="cartItemsContainer" class="flex-1 overflow-y-auto px-6 py-5 space-y-4"></div>
 
       <!-- Drawer Footer -->
       <div class="border-t border-gold-400/35 bg-porcelain-100 px-6 py-5 space-y-4">
         <div class="space-y-1.5 text-sm">
           <div class="flex justify-between text-obsidian-500">
-            <span>Toplam Ürün</span>
-            <span id="cartSummaryQty">0 adet</span>
+            <span>Ara Toplam (<span id="cartSummaryQty">0 adet</span>)</span>
+            <span id="cartSubtotalText">0 TL</span>
           </div>
-          <div class="flex justify-between items-baseline pt-1">
+          <div class="flex justify-between text-obsidian-500">
+            <span>Kargo Ücreti</span>
+            <span id="cartShippingText" class="font-semibold text-emerald-700">Ücretsiz</span>
+          </div>
+          <div class="flex justify-between items-baseline pt-2 border-t border-gold-400/25">
             <span class="font-display text-sm font-bold uppercase tracking-wider text-obsidian-900">Genel Toplam</span>
             <span id="cartSummaryTotal" class="font-display text-2xl font-bold text-obsidian-900">0 TL</span>
           </div>
         </div>
 
         <div class="space-y-2.5">
-          <button id="copyCartDmBtn" type="button" class="btn-gold w-full py-3.5 px-5 rounded-full text-xs">
-            Instagram DM Sipariş Metnini Kopyala
+          <button id="openCheckoutFromCartBtn" type="button" class="btn-gold w-full py-3.5 px-5 rounded-full text-xs">
+            Siparişi Tamamla (Hızlı Ödeme)
           </button>
-          <a id="cartDolapBtn" href="https://dolap.com" target="_blank" rel="noopener noreferrer"
-            class="btn-porcelain-gold w-full py-3 px-5 rounded-full text-[11px] font-semibold tracking-[0.14em] uppercase inline-flex items-center justify-center gap-2">
-            <span>Dolap Üzerinden Tamamla</span>
-            <span>&nearr;</span>
-          </a>
+          <button id="wpCartOrderBtn" type="button" class="btn-whatsapp w-full py-3 px-5 rounded-full text-[11px] inline-flex items-center justify-center gap-2">
+            <span>WhatsApp ile Sepeti Sipariş Et</span>
+          </button>
+          <button id="copyCartDmBtn" type="button" class="btn-porcelain-gold w-full py-2.5 px-5 rounded-full text-[10px] font-semibold tracking-[0.14em] uppercase">
+            Instagram DM Metnini Kopyala
+          </button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ==================== ADMIN / PRICE & LINK MANAGEMENT MODAL ==================== -->
+  <!-- ==================== CHECKOUT / HIZLI SİPARİŞ MODAL ==================== -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-obsidian-900/70 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl max-h-[92vh] overflow-y-auto rounded-[28px] bg-white border border-gold-400/60 shadow-2xl">
+      <div class="gold-ribbon px-6 py-4 flex items-center justify-between">
+        <div>
+          <p class="text-[10px] font-bold tracking-[0.24em] uppercase text-obsidian-900/80">FEVER PARFUMS E-TİCARET</p>
+          <h3 class="font-display text-lg font-bold text-obsidian-900">Sipariş &amp; Teslimat Bilgileri</h3>
+        </div>
+        <button id="closeCheckoutModal" type="button" class="w-9 h-9 rounded-full bg-obsidian-900/15 hover:bg-obsidian-900/25 inline-flex items-center justify-center text-obsidian-900">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="checkoutModalBody" class="p-6 sm:p-8"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ACCOUNT / MEMBERSHIP MODAL ==================== -->
+  <div id="accountModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-obsidian-900/70 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl max-h-[92vh] overflow-y-auto rounded-[28px] bg-white border border-gold-400/60 shadow-2xl">
+      <div class="gold-ribbon px-6 py-4 flex items-center justify-between">
+        <div>
+          <p class="text-[10px] font-bold tracking-[0.24em] uppercase text-obsidian-900/80">FEVER PARFUMS ÜYELİK</p>
+          <h3 id="accountModalTitle" class="font-display text-lg font-bold text-obsidian-900">Üye Girişi &amp; Hesabım</h3>
+        </div>
+        <button id="closeAccountModal" type="button" class="w-9 h-9 rounded-full bg-obsidian-900/15 hover:bg-obsidian-900/25 inline-flex items-center justify-center text-obsidian-900">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="accountModalBody" class="p-6 sm:p-8"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ADMIN / STORE MANAGEMENT MODAL ==================== -->
   <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-obsidian-900/70 backdrop-blur-sm">
     <div class="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-[28px] bg-white border border-gold-400/60 shadow-2xl">
       <div class="gold-ribbon px-6 py-4 flex items-center justify-between">
         <div>
           <p class="text-[10px] font-bold tracking-[0.24em] uppercase text-obsidian-900/80">FEVER PARFUMS YÖNETİM</p>
-          <h3 class="font-display text-lg font-bold text-obsidian-900">Fiyat, Dolap Linki &amp; Galeri Güncelleme Paneli</h3>
+          <h3 class="font-display text-lg font-bold text-obsidian-900">Fiyat, WhatsApp, Kargo &amp; Galeri Yönetim Paneli</h3>
         </div>
         <button id="closeAdminModal" type="button" class="w-9 h-9 rounded-full bg-obsidian-900/15 hover:bg-obsidian-900/25 inline-flex items-center justify-center text-obsidian-900">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -667,13 +800,12 @@
       </div>
 
       <form id="adminForm" class="p-6 sm:p-8 space-y-7">
-        <!-- Global Store Settings -->
         <div class="rounded-2xl bg-porcelain-100 border border-gold-400/35 p-5 space-y-4">
           <h4 class="font-display text-sm font-bold uppercase tracking-wider text-obsidian-900">Genel Mağaza Ayarları</h4>
           <div class="grid sm:grid-cols-2 gap-4">
             <div>
-              <label class="block text-xs font-semibold text-obsidian-700 mb-1">Genel Dolap Mağaza Linki</label>
-              <input id="cfgDolapStore" type="url" class="w-full rounded-xl border border-gold-400/45 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" placeholder="https://dolap.com/profil/feverparfum" />
+              <label class="block text-xs font-semibold text-obsidian-700 mb-1">WhatsApp Numarası (Ülke Koduyla)</label>
+              <input id="cfgWhatsapp" type="text" class="w-full rounded-xl border border-gold-400/45 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" placeholder="905551234567" />
             </div>
             <div>
               <label class="block text-xs font-semibold text-obsidian-700 mb-1">Instagram Kullanıcı Adı</label>
@@ -684,21 +816,21 @@
               <input id="cfgDuoPrice" type="number" min="1" class="w-full rounded-xl border border-gold-400/45 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" />
             </div>
             <div>
-              <label class="block text-xs font-semibold text-obsidian-700 mb-1">Üst Altın Şerit Duyuru Metni</label>
+              <label class="block text-xs font-semibold text-obsidian-700 mb-1">Ücretsiz Kargo Limiti (TL)</label>
+              <input id="cfgFreeShipping" type="number" min="0" class="w-full rounded-xl border border-gold-400/45 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-obsidian-700 mb-1">Üst Duyuru Şeridi Metni</label>
               <input id="cfgAnnouncement" type="text" class="w-full rounded-xl border border-gold-400/45 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" />
             </div>
           </div>
         </div>
 
-        <!-- Per-Product Settings -->
         <div class="space-y-4">
-          <h4 class="font-display text-sm font-bold uppercase tracking-wider text-obsidian-900">Ürün Fiyat, Dolap Linki &amp; Galeri Görselleri</h4>
-          <div id="adminProductsContainer" class="space-y-4">
-            <!-- Rendered by JS -->
-          </div>
+          <h4 class="font-display text-sm font-bold uppercase tracking-wider text-obsidian-900">Ürün Fiyat, Stok &amp; Galeri Görselleri</h4>
+          <div id="adminProductsContainer" class="space-y-4"></div>
         </div>
 
-        <!-- Admin Actions -->
         <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-gold-400/30">
           <div class="flex flex-wrap gap-2">
             <button id="exportConfigBtn" type="button" class="btn-porcelain-gold px-4 py-2.5 rounded-full text-[11px] font-semibold uppercase tracking-wider">
@@ -726,20 +858,24 @@
 
   <!-- ==================== APPLICATION SCRIPT ==================== -->
   <script>
-    const STORAGE_KEY_CONFIG = 'fever_parfums_config_v3';
-    const STORAGE_KEY_CART = 'fever_parfums_cart_v1';
+    const STORAGE_KEY_CONFIG = 'fever_parfums_config_v4';
+    const STORAGE_KEY_CART = 'fever_parfums_cart_v2';
+    const STORAGE_KEY_USERS = 'fever_parfums_users_v1';
+    const STORAGE_KEY_SESSION = 'fever_parfums_session_v1';
+    const STORAGE_KEY_ORDERS = 'fever_parfums_orders_v1';
 
-    // Default Store Configuration (100% compliant naming: NARCOTIQUE & GREEN SERIES)
     const DEFAULT_CONFIG = {
-      dolapStoreUrl: 'https://dolap.com',
+      whatsappNumber: '905000000000',
       instagramHandle: '@fever.parfum',
       duoSetPrice: 1290,
-      announcementText: "24K LÜKS SERİ • 100 ML MATCAP NİŞ & AFRODİZYAK PARFÜMLER • 2'Lİ AVANTAJ SETLERİNDE ÖZEL FİYAT",
+      freeShippingThreshold: 1000,
+      shippingFee: 79,
+      announcementText: "100 ML YÜKSEK ESANSLI AFRODİZYAK NİŞ PARFÜMLER • 2'Lİ AVANTAJ SETLERİNDE ÖZEL FİYAT • AYNI GÜN HIZLI KARGO",
       products: [
         {
           id: 'matcap-rouge',
           name: 'MATCAP ROUGE',
-          subtitle: 'Kırmızı Seri • 100 ml',
+          subtitle: '100 ml • Afrodizyak Seri',
           inspiration: 'Baccarat Rouge 540 Tarzı',
           category: 'gece',
           gender: 'Unisex',
@@ -749,20 +885,15 @@
           price: 790,
           oldPrice: 990,
           inStock: true,
-          dolapUrl: 'https://dolap.com',
           badge: 'En Çok Tercih Edilen',
-          description: 'Kristalize safran ve zarif yaseminin, sıcak amber ve odunsu sedir ağacıyla birleştiği baş döndürücü imza koku. Teninizde saatlerce parlayan lüks bir aura yaratır.',
+          description: 'Kristalize safran ve zarif yaseminin, sıcak amber ve odunsu sedir ağacıyla birleştiği baş döndürücü imza koku. Teninizde saatlerce parlayan güçlü ve afrodizyak bir aura yaratır.',
           notes: {
             top: ['Safran', 'Yasemin'],
             heart: ['Amber', 'Ambroksan'],
             base: ['Sedir Ağacı', 'Sıcak Reçine']
           },
           allNotes: ['Safran', 'Yasemin', 'Amber', 'Ambroksan', 'Sedir Ağacı'],
-          metrics: {
-            longevity: 96,
-            sillage: 94,
-            aphrodisiac: 97
-          },
+          metrics: { longevity: 96, sillage: 94, aphrodisiac: 97 },
           gallery: [
             { src: 'assets/images/v3-matcap-rouge-studio.jpg', label: 'Stüdyo Kutu & Şişe' },
             { src: 'assets/images/v3-matcap-rouge-notes.jpg', label: 'Koku Notaları' },
@@ -772,7 +903,7 @@
         {
           id: 'matcap-eros',
           name: 'MATCAP EROS',
-          subtitle: 'Lacivert Seri • 100 ml',
+          subtitle: '100 ml • Afrodizyak Seri',
           inspiration: 'Versace Eros Tarzı',
           category: 'gunduz',
           gender: 'Erkek / Unisex',
@@ -782,7 +913,6 @@
           price: 750,
           oldPrice: 950,
           inStock: true,
-          dolapUrl: 'https://dolap.com',
           badge: 'Gündüz Favorisi',
           description: 'Taze nane ve çıtır yeşil elmanın ferah açılışını, kremamsı tonka fasulyesi ve sıcak vanilya ile buluşturan karizmatik ve yüksek enerjili afrodizyak kompozisyon.',
           notes: {
@@ -791,11 +921,7 @@
             base: ['Madagaskar Vanilyası', 'Sıcak Odunlar']
           },
           allNotes: ['Nane', 'Yeşil Elma', 'Tonka', 'Vanilya'],
-          metrics: {
-            longevity: 91,
-            sillage: 92,
-            aphrodisiac: 93
-          },
+          metrics: { longevity: 91, sillage: 92, aphrodisiac: 93 },
           gallery: [
             { src: 'assets/images/v3-matcap-eros-studio.jpg', label: 'Stüdyo Kutu & Şişe' },
             { src: 'assets/images/v3-matcap-eros-notes.jpg', label: 'Koku Notaları' },
@@ -805,7 +931,7 @@
         {
           id: 'narcotique',
           name: 'NARCOTIQUE',
-          subtitle: 'Antrasit Seri • 100 ml',
+          subtitle: '100 ml • Afrodizyak Seri',
           inspiration: 'Fleur Narcotique Tarzı',
           category: 'gunduz',
           gender: 'Unisex',
@@ -815,7 +941,6 @@
           price: 790,
           oldPrice: 990,
           inStock: true,
-          dolapUrl: 'https://dolap.com',
           badge: 'Hipnotik Çiçeksi',
           description: 'Işıltılı bergamot, egzotik liçi ve kadifemsi şeftali dokunuşlarının beyaz yasemin ve temiz beyaz misk üzerinde süzüldüğü sofistike, bağımlılık yaratan modern niş parfüm.',
           notes: {
@@ -824,11 +949,7 @@
             base: ['Beyaz Misk', 'Yumuşak Odun']
           },
           allNotes: ['Bergamot', 'Liçi', 'Şeftali', 'Yasemin', 'Beyaz Misk'],
-          metrics: {
-            longevity: 93,
-            sillage: 95,
-            aphrodisiac: 95
-          },
+          metrics: { longevity: 93, sillage: 95, aphrodisiac: 95 },
           gallery: [
             { src: 'assets/images/v3-narcotique-studio.jpg', label: 'Stüdyo Kutu & Şişe' },
             { src: 'assets/images/v3-narcotique-notes.jpg', label: 'Koku Notaları' },
@@ -838,7 +959,7 @@
         {
           id: 'green-series',
           name: 'GREEN SERIES',
-          subtitle: 'Yeşil Seri • 100 ml',
+          subtitle: '100 ml • Afrodizyak Seri',
           inspiration: 'Black Afgano Tarzı',
           category: 'gece',
           gender: 'Unisex',
@@ -848,7 +969,6 @@
           price: 820,
           oldPrice: 1050,
           inStock: true,
-          dolapUrl: 'https://dolap.com',
           badge: 'Ekstra Yoğun',
           description: 'Aromatik yeşil notaların kavrulmuş koyu kahve, olgun tütün yaprağı, mistik tütsü ve derin ud ağacıyla harmanlandığı karanlık, güçlü ve son derece kalıcı niş başyapıt.',
           notes: {
@@ -857,11 +977,7 @@
             base: ['Tütsü', 'Ud Ağacı']
           },
           allNotes: ['Aromatik Yeşil Notalar', 'Kahve', 'Tütün', 'Tütsü', 'Ud Ağacı'],
-          metrics: {
-            longevity: 98,
-            sillage: 96,
-            aphrodisiac: 96
-          },
+          metrics: { longevity: 98, sillage: 96, aphrodisiac: 96 },
           gallery: [
             { src: 'assets/images/v3-green-series-studio.jpg', label: 'Stüdyo Kutu & Şişe' },
             { src: 'assets/images/v3-green-series-notes.jpg', label: 'Koku Notaları' },
@@ -872,42 +988,36 @@
     };
 
     // State
-    let storeConfig = loadConfig();
-    let cart = loadCart();
+    let storeConfig = loadJson(STORAGE_KEY_CONFIG, DEFAULT_CONFIG, c => c && Array.isArray(c.products) && c.products.length === 4);
+    let cart = loadJson(STORAGE_KEY_CART, []);
+    let users = loadJson(STORAGE_KEY_USERS, []);
+    let currentUserEmail = localStorage.getItem(STORAGE_KEY_SESSION) || '';
+    let orders = loadJson(STORAGE_KEY_ORDERS, []);
     let activeFilter = 'all';
     let cardActiveImgIndex = {};
     let duoDayId = 'matcap-eros';
     let duoNightId = 'matcap-rouge';
 
-    function loadConfig() {
+    function loadJson(key, fallback, validator) {
       try {
-        const saved = localStorage.getItem(STORAGE_KEY_CONFIG);
-        if (!saved) return structuredClone(DEFAULT_CONFIG);
-        const parsed = JSON.parse(saved);
-        if (!parsed.products || !Array.isArray(parsed.products) || parsed.products.length !== 4) {
-          return structuredClone(DEFAULT_CONFIG);
-        }
+        const raw = localStorage.getItem(key);
+        if (!raw) return structuredClone(fallback);
+        const parsed = JSON.parse(raw);
+        if (validator && !validator(parsed)) return structuredClone(fallback);
         return parsed;
       } catch {
-        return structuredClone(DEFAULT_CONFIG);
+        return structuredClone(fallback);
       }
     }
 
-    function saveConfig() {
-      localStorage.setItem(STORAGE_KEY_CONFIG, JSON.stringify(storeConfig));
-    }
+    function saveConfig() { localStorage.setItem(STORAGE_KEY_CONFIG, JSON.stringify(storeConfig)); }
+    function saveCart() { localStorage.setItem(STORAGE_KEY_CART, JSON.stringify(cart)); }
+    function saveUsers() { localStorage.setItem(STORAGE_KEY_USERS, JSON.stringify(users)); }
+    function saveOrders() { localStorage.setItem(STORAGE_KEY_ORDERS, JSON.stringify(orders)); }
 
-    function loadCart() {
-      try {
-        const saved = localStorage.getItem(STORAGE_KEY_CART);
-        return saved ? JSON.parse(saved) : [];
-      } catch {
-        return [];
-      }
-    }
-
-    function saveCart() {
-      localStorage.setItem(STORAGE_KEY_CART, JSON.stringify(cart));
+    function getCurrentUser() {
+      if (!currentUserEmail) return null;
+      return users.find(u => u.email.toLowerCase() === currentUserEmail.toLowerCase()) || null;
     }
 
     function formatPrice(val) {
@@ -918,6 +1028,16 @@
       const clean = (handle || '@fever.parfum').replace(/^@/, '').trim();
       return `https://instagram.com/${clean}`;
     }
+
+    function cleanWhatsappDigits() {
+      return (storeConfig.whatsappNumber || '905000000000').replace(/\D/g, '');
+    }
+
+    window.openWhatsAppChat = function(message) {
+      const digits = cleanWhatsappDigits();
+      const url = `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    };
 
     function showToast(msg) {
       const toast = document.getElementById('toast');
@@ -946,24 +1066,23 @@
       }
     }
 
-    // ==================== RENDER GLOBAL LINKS ====================
+    // ==================== GLOBAL SETTINGS & HEADER ====================
     function applyGlobalSettings() {
       const igUrl = cleanInstagramUrl(storeConfig.instagramHandle);
       const handle = storeConfig.instagramHandle.startsWith('@') ? storeConfig.instagramHandle : '@' + storeConfig.instagramHandle;
 
       document.getElementById('announcementText').textContent = storeConfig.announcementText;
-      document.getElementById('headerInstagramLink').href = igUrl;
-      document.getElementById('headerIgHandle').textContent = handle;
       document.getElementById('ctaInstagramLink').href = igUrl;
       document.getElementById('ctaInstagramLink').querySelector('span').textContent = `Instagram ${handle}`;
       document.getElementById('footerIgHandle').textContent = handle;
 
-      document.getElementById('heroDolapLink').href = storeConfig.dolapStoreUrl;
-      document.getElementById('ctaDolapLink').href = storeConfig.dolapStoreUrl;
-      document.getElementById('cartDolapBtn').href = storeConfig.dolapStoreUrl;
+      const user = getCurrentUser();
+      document.getElementById('headerAccountLabel').textContent = user ? user.name.split(' ')[0] : 'Üyelik';
+      prefillQuickOrderForm();
+      populateQuickOrderProducts();
     }
 
-    // ==================== RENDER PRODUCT CARDS ====================
+    // ==================== PRODUCT CARDS ====================
     function renderProducts() {
       const grid = document.getElementById('productGrid');
       const filtered = storeConfig.products.filter(p => {
@@ -981,14 +1100,12 @@
 
         return `
           <article class="porcelain-card rounded-[24px] overflow-hidden flex flex-col">
-            <!-- Clickable Image Gallery Stage -->
             <div class="relative bg-porcelain-100 p-3 pb-0">
               <div class="relative aspect-square rounded-[18px] overflow-hidden bg-white border border-gold-400/20 group cursor-pointer"
                    onclick="openProductModal('${product.id}')">
                 <img id="card-img-${product.id}" src="${activeImg.src}" alt="${product.name} - ${activeImg.label}"
                      class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
 
-                <!-- Top Badges -->
                 <div class="absolute top-3 left-3 flex flex-col gap-1.5">
                   <span class="gold-metallic-badge px-2.5 py-1 rounded-full text-[9px] font-bold tracking-[0.14em] uppercase">
                     ${product.badge}
@@ -996,13 +1113,11 @@
                   ${discountPct > 0 ? `<span class="px-2.5 py-0.5 rounded-full bg-obsidian-900/85 text-gold-200 text-[9px] font-semibold tracking-wider uppercase w-fit">%${discountPct} İndirim</span>` : ''}
                 </div>
 
-                <!-- Quick Inspect Hint -->
                 <div class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-white/92 backdrop-blur-sm border border-gold-400/50 text-[10px] font-semibold tracking-wider uppercase text-obsidian-900 shadow-sm opacity-95 group-hover:bg-obsidian-900 group-hover:text-gold-200 transition-colors">
                   Detay İncele
                 </div>
               </div>
 
-              <!-- Clickable Thumbnail Strip -->
               <div class="flex items-center justify-center gap-2 py-3">
                 ${product.gallery.map((g, idx) => `
                   <button type="button" onclick="switchCardImage('${product.id}', ${idx})"
@@ -1014,12 +1129,11 @@
               </div>
             </div>
 
-            <!-- Card Content -->
             <div class="px-5 pb-5 pt-1 flex-1 flex flex-col">
               <div class="flex items-center justify-between gap-2 text-[10px] font-semibold tracking-[0.18em] uppercase text-obsidian-500">
                 <span class="inline-flex items-center gap-1.5">
                   <span class="w-2.5 h-2.5 rounded-full border border-black/15" style="background:${product.colorHex}"></span>
-                  ${product.colorLabel}
+                  100 ml
                 </span>
                 <span>${product.timeTag}</span>
               </div>
@@ -1030,21 +1144,18 @@
               </h3>
               <p class="text-xs font-medium text-gold-600 mt-0.5">${product.inspiration}</p>
 
-              <!-- Note Chips -->
               <div class="mt-3 flex flex-wrap gap-1.5">
                 ${product.allNotes.slice(0, 4).map(n => `
                   <span class="px-2.5 py-1 rounded-full bg-porcelain-200/80 border border-gold-400/25 text-[10px] font-medium text-obsidian-700">${n}</span>
                 `).join('')}
               </div>
 
-              <!-- Mini Performance Bars -->
               <div class="mt-4 pt-3.5 border-t border-gold-400/20 space-y-2">
                 ${renderMetricBar('Kalıcılık', product.metrics.longevity)}
                 ${renderMetricBar('Yayılım', product.metrics.sillage)}
                 ${renderMetricBar('Afrodizyak', product.metrics.aphrodisiac)}
               </div>
 
-              <!-- Price + CTAs -->
               <div class="mt-5 pt-4 border-t border-gold-400/25 flex items-end justify-between gap-2">
                 <div>
                   ${product.oldPrice > product.price ? `<span class="block text-xs text-obsidian-500 line-through">${formatPrice(product.oldPrice)}</span>` : ''}
@@ -1061,13 +1172,13 @@
                   Sepete Ekle
                 </button>
                 <div class="grid grid-cols-2 gap-2">
-                  <a href="${product.dolapUrl || storeConfig.dolapStoreUrl}" target="_blank" rel="noopener noreferrer"
-                    class="btn-porcelain-gold py-2.5 px-3 rounded-full text-[10px] font-semibold tracking-wider uppercase text-center">
-                    Dolap'ta Al &nearr;
-                  </a>
-                  <button type="button" onclick="copySingleProductDm('${product.id}')"
-                    class="btn-porcelain-gold py-2.5 px-3 rounded-full text-[10px] font-semibold tracking-wider uppercase text-center">
-                    DM Kopyala
+                  <button type="button" ${!product.inStock ? 'disabled' : ''} onclick="buyNowSingle('${product.id}')"
+                    class="btn-porcelain-gold py-2.5 px-3 rounded-full text-[10px] font-semibold tracking-wider uppercase text-center disabled:opacity-45">
+                    Hızlı Al
+                  </button>
+                  <button type="button" onclick="wpSingleProduct('${product.id}')"
+                    class="btn-whatsapp py-2.5 px-3 rounded-full text-[10px] text-center">
+                    WP Sipariş
                   </button>
                 </div>
               </div>
@@ -1107,7 +1218,6 @@
         const currentImg = product.gallery[modalImgIdx] || product.gallery[0];
         body.innerHTML = `
           <div class="grid md:grid-cols-12 gap-8 items-start">
-            <!-- Left Gallery -->
             <div class="md:col-span-5">
               <div class="rounded-2xl overflow-hidden aspect-square border border-gold-400/35 bg-porcelain-100">
                 <img src="${currentImg.src}" alt="${product.name}" class="w-full h-full object-cover" />
@@ -1123,12 +1233,11 @@
               <p class="mt-2 text-center text-[11px] font-medium text-obsidian-500">${currentImg.label}</p>
             </div>
 
-            <!-- Right Details -->
             <div class="md:col-span-7 space-y-5">
               <div>
                 <div class="flex flex-wrap items-center gap-2">
                   <span class="gold-metallic-badge px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase">${product.badge}</span>
-                  <span class="px-3 py-1 rounded-full bg-porcelain-200 text-obsidian-700 text-[10px] font-semibold uppercase tracking-wider">${product.subtitle}</span>
+                  <span class="px-3 py-1 rounded-full bg-porcelain-200 text-obsidian-700 text-[10px] font-semibold uppercase tracking-wider">100 ml</span>
                   <span class="px-3 py-1 rounded-full bg-porcelain-200 text-obsidian-700 text-[10px] font-semibold uppercase tracking-wider">${product.gender}</span>
                 </div>
                 <h3 class="mt-3 font-display text-3xl font-semibold text-obsidian-900 tracking-wide">${product.name}</h3>
@@ -1137,7 +1246,6 @@
 
               <p class="text-sm leading-relaxed text-obsidian-600">${product.description}</p>
 
-              <!-- Fragrance Pyramid -->
               <div class="rounded-2xl bg-porcelain-100 border border-gold-400/35 p-4 space-y-3">
                 <p class="font-display text-xs font-bold uppercase tracking-[0.2em] text-obsidian-900">Koku Piramidi</p>
                 <div class="grid sm:grid-cols-3 gap-3 text-xs">
@@ -1156,15 +1264,13 @@
                 </div>
               </div>
 
-              <!-- Detailed Performance Bars -->
               <div class="space-y-2.5">
-                <p class="font-display text-xs font-bold uppercase tracking-[0.2em] text-obsidian-900">Performans &amp; Etki Profili</p>
+                <p class="font-display text-xs font-bold uppercase tracking-[0.2em] text-obsidian-900">Performans &amp; Afrodizyak Profili</p>
                 ${renderMetricBar('Kalıcılık', product.metrics.longevity)}
                 ${renderMetricBar('Yayılım', product.metrics.sillage)}
                 ${renderMetricBar('Afrodizyak', product.metrics.aphrodisiac)}
               </div>
 
-              <!-- Price & Action Row -->
               <div class="pt-4 border-t border-gold-400/30 flex flex-wrap items-center justify-between gap-4">
                 <div>
                   ${product.oldPrice > product.price ? `<span class="block text-xs text-obsidian-500 line-through">${formatPrice(product.oldPrice)}</span>` : ''}
@@ -1175,13 +1281,13 @@
                     class="btn-gold px-6 py-3.5 rounded-full text-xs disabled:opacity-45">
                     Sepete Ekle
                   </button>
-                  <a href="${product.dolapUrl || storeConfig.dolapStoreUrl}" target="_blank" rel="noopener noreferrer"
-                    class="btn-porcelain-gold px-5 py-3.5 rounded-full text-xs font-semibold uppercase tracking-wider">
-                    Dolap'ta Al &nearr;
-                  </a>
-                  <button type="button" onclick="copySingleProductDm('${product.id}')"
-                    class="btn-porcelain-gold px-5 py-3.5 rounded-full text-xs font-semibold uppercase tracking-wider">
-                    DM Sipariş Kopyala
+                  <button type="button" ${!product.inStock ? 'disabled' : ''} onclick="closeProductModal(); buyNowSingle('${product.id}');"
+                    class="btn-porcelain-gold px-5 py-3.5 rounded-full text-xs font-semibold uppercase tracking-wider disabled:opacity-45">
+                    Hızlı Sipariş
+                  </button>
+                  <button type="button" onclick="wpSingleProduct('${product.id}')"
+                    class="btn-whatsapp px-5 py-3.5 rounded-full text-xs">
+                    WhatsApp
                   </button>
                 </div>
               </div>
@@ -1210,7 +1316,7 @@
       document.body.style.overflow = '';
     }
 
-    // ==================== 2'Lİ AVANTAJ SETİ OLUŞTURUCU ====================
+    // ==================== 2'Lİ AVANTAJ SETİ ====================
     function renderDuoBuilder() {
       const dayContainer = document.getElementById('duoDayOptions');
       const nightContainer = document.getElementById('duoNightOptions');
@@ -1227,7 +1333,7 @@
               ${isSelected ? `<span class="absolute top-1.5 right-1.5 w-5 h-5 rounded-full gold-metallic-badge inline-flex items-center justify-center text-[10px] font-bold">✓</span>` : ''}
             </div>
             <p class="font-display text-xs font-bold text-obsidian-900 truncate">${product.name}</p>
-            <p class="text-[10px] text-obsidian-500 truncate mt-0.5">${product.colorLabel}</p>
+            <p class="text-[10px] text-obsidian-500 truncate mt-0.5">100 ml</p>
           </button>
         `;
       };
@@ -1244,12 +1350,12 @@
 
       document.getElementById('duoPreviewCards').innerHTML = `
         <div class="rounded-2xl bg-white p-2.5 border border-gold-400/35 text-center">
-          <span class="block text-[9px] font-bold uppercase tracking-widest text-gold-600 mb-1.5">Gündüz</span>
+          <span class="block text-[9px] font-bold uppercase tracking-widest text-gold-600 mb-1.5">Gündüz • 100 ml</span>
           <img src="${dayP.gallery[0].src}" alt="${dayP.name}" class="w-full aspect-square object-cover rounded-xl mb-1.5" />
           <p class="font-display text-[11px] font-bold text-obsidian-900 truncate">${dayP.name}</p>
         </div>
         <div class="rounded-2xl bg-white p-2.5 border border-gold-400/35 text-center">
-          <span class="block text-[9px] font-bold uppercase tracking-widest text-gold-600 mb-1.5">Gece</span>
+          <span class="block text-[9px] font-bold uppercase tracking-widest text-gold-600 mb-1.5">Gece • 100 ml</span>
           <img src="${nightP.gallery[0].src}" alt="${nightP.name}" class="w-full aspect-square object-cover rounded-xl mb-1.5" />
           <p class="font-display text-[11px] font-bold text-obsidian-900 truncate">${nightP.name}</p>
         </div>
@@ -1268,6 +1374,14 @@
     };
 
     // ==================== CART LOGIC ====================
+    function getCartTotals() {
+      const totalQty = cart.reduce((acc, i) => acc + i.qty, 0);
+      const subtotal = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
+      const threshold = Number(storeConfig.freeShippingThreshold) || 1000;
+      const shipping = subtotal === 0 || subtotal >= threshold ? 0 : (Number(storeConfig.shippingFee) || 79);
+      return { totalQty, subtotal, shipping, grandTotal: subtotal + shipping, threshold };
+    }
+
     window.addSingleToCart = function(productId) {
       const product = storeConfig.products.find(p => p.id === productId);
       if (!product) return;
@@ -1283,7 +1397,7 @@
           type: 'single',
           productId: product.id,
           title: product.name,
-          subtitle: `${product.subtitle} (${product.colorLabel})`,
+          subtitle: '100 ml',
           image: product.gallery[0].src,
           price: Number(product.price),
           qty: 1
@@ -1292,6 +1406,11 @@
       saveCart();
       renderCart();
       showToast(`${product.name} sepete eklendi`);
+    };
+
+    window.buyNowSingle = function(productId) {
+      addSingleToCart(productId);
+      openCheckoutModal();
     };
 
     function addDuoSetToCart() {
@@ -1309,7 +1428,7 @@
           key,
           type: 'duo',
           title: `2'li Avantaj Seti (Gündüz + Gece)`,
-          subtitle: `Gündüz: ${dayP.name} + Gece: ${nightP.name}`,
+          subtitle: `${dayP.name} (100 ml) + ${nightP.name} (100 ml)`,
           image: 'assets/images/v3-hero-collection.jpg',
           price: Number(storeConfig.duoSetPrice),
           qty: 1
@@ -1338,12 +1457,21 @@
 
     function renderCart() {
       const container = document.getElementById('cartItemsContainer');
-      const totalQty = cart.reduce((acc, i) => acc + i.qty, 0);
-      const totalPrice = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
+      const { totalQty, subtotal, shipping, grandTotal, threshold } = getCartTotals();
 
       document.getElementById('cartCountBadge').textContent = totalQty;
       document.getElementById('cartSummaryQty').textContent = `${totalQty} adet`;
-      document.getElementById('cartSummaryTotal').textContent = formatPrice(totalPrice);
+      document.getElementById('cartSubtotalText').textContent = formatPrice(subtotal);
+      document.getElementById('cartShippingText').textContent = shipping === 0 ? 'Ücretsiz' : formatPrice(shipping);
+      document.getElementById('cartShippingText').className = shipping === 0 ? 'font-semibold text-emerald-700' : 'font-semibold text-obsidian-800';
+      document.getElementById('cartSummaryTotal').textContent = formatPrice(grandTotal);
+
+      const pct = threshold > 0 ? Math.min(100, Math.round((subtotal / threshold) * 100)) : 100;
+      document.getElementById('shippingProgressBar').style.width = `${pct}%`;
+      document.getElementById('shippingPctText').textContent = `${pct}%`;
+      document.getElementById('shippingStatusText').textContent = subtotal >= threshold
+        ? 'Tebrikler! Ücretsiz Kargo kazandınız'
+        : `Ücretsiz kargo için ${formatPrice(threshold - subtotal)} kaldı`;
 
       if (cart.length === 0) {
         container.innerHTML = `
@@ -1352,7 +1480,7 @@
               <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
             </div>
             <p class="font-display text-lg font-semibold text-obsidian-900">Sepetiniz Henüz Boş</p>
-            <p class="text-xs text-obsidian-500 mt-1.5 max-w-xs">Matcap 100 ml koleksiyonumuzdan dilediğiniz parfümü veya 2'li Avantaj Setini ekleyebilirsiniz.</p>
+            <p class="text-xs text-obsidian-500 mt-1.5 max-w-xs">100 ml niş parfüm koleksiyonumuzdan dilediğiniz kokuyu veya 2'li Avantaj Setini ekleyebilirsiniz.</p>
           </div>
         `;
         return;
@@ -1360,14 +1488,14 @@
 
       container.innerHTML = cart.map(item => `
         <div class="flex gap-3.5 p-3.5 rounded-2xl bg-porcelain-100 border border-gold-400/30">
-          <img src="${item.image}" alt="${item.title}" class="w-16 h-20 rounded-xl object-cover border border-gold-400/30 shrink-0" />
+          <img src="${item.image}" alt="${item.title}" class="w-16 h-16 rounded-xl object-cover border border-gold-400/30 shrink-0" />
           <div class="flex-1 min-w-0">
             <div class="flex items-start justify-between gap-2">
               <h4 class="font-display text-sm font-bold text-obsidian-900 leading-snug">${item.title}</h4>
               <button type="button" onclick="removeCartItem('${item.key}')" class="text-obsidian-500 hover:text-red-600 text-xs" title="Kaldır">✕</button>
             </div>
             <p class="text-[11px] text-obsidian-500 mt-0.5">${item.subtitle}</p>
-            <div class="mt-3 flex items-center justify-between">
+            <div class="mt-2.5 flex items-center justify-between">
               <div class="inline-flex items-center rounded-full border border-gold-400/45 bg-white">
                 <button type="button" onclick="updateCartQty('${item.key}', -1)" class="px-2.5 py-0.5 text-xs font-bold hover:text-gold-600">−</button>
                 <span class="px-2 text-xs font-semibold">${item.qty}</span>
@@ -1390,58 +1518,454 @@
       document.body.style.overflow = '';
     }
 
-    // ==================== INSTAGRAM DM ORDER COPY ====================
-    window.copySingleProductDm = function(productId) {
+    // ==================== WHATSAPP & INSTAGRAM DM HELPERS ====================
+    window.wpSingleProduct = function(productId) {
       const p = storeConfig.products.find(x => x.id === productId);
       if (!p) return;
       const msg = [
-        `Merhaba ${storeConfig.instagramHandle} ✨`,
-        `FEVER PARFUMS web sitesinden sipariş vermek istiyorum:`,
-        `• Ürün: ${p.name} (${p.subtitle})`,
-        `• Fiyat: ${formatPrice(p.price)}`,
-        `Dolap ilan linki veya sipariş detayları için dönüşünüzü rica ederim.`
+        `Merhaba FEVER PARFUMS,`,
+        `Web sitenizden sipariş vermek istiyorum:`,
+        `• Ürün: ${p.name} (100 ml)`,
+        `• Fiyat: ${formatPrice(p.price)}`
       ].join('\n');
-      copyToClipboard(msg, 'Instagram DM sipariş metni kopyalandı!');
+      openWhatsAppChat(msg);
     };
+
+    function wpDuoOrder() {
+      const dayP = storeConfig.products.find(p => p.id === duoDayId);
+      const nightP = storeConfig.products.find(p => p.id === duoNightId);
+      if (!dayP || !nightP) return;
+      const msg = [
+        `Merhaba FEVER PARFUMS,`,
+        `2'li Avantaj Seti (Gündüz + Gece) sipariş vermek istiyorum:`,
+        `• Gündüz: ${dayP.name} (100 ml)`,
+        `• Gece: ${nightP.name} (100 ml)`,
+        `• Set Fiyatı: ${formatPrice(storeConfig.duoSetPrice)}`
+      ].join('\n');
+      openWhatsAppChat(msg);
+    }
 
     function copyDuoDm() {
       const dayP = storeConfig.products.find(p => p.id === duoDayId);
       const nightP = storeConfig.products.find(p => p.id === duoNightId);
       if (!dayP || !nightP) return;
       const msg = [
-        `Merhaba ${storeConfig.instagramHandle} ✨`,
-        `FEVER PARFUMS 2'li Avantaj Seti (Gündüz + Gece) sipariş vermek istiyorum:`,
-        `• Gündüz İmzası: ${dayP.name} (100 ml)`,
-        `• Gece İmzası: ${nightP.name} (100 ml)`,
-        `• 2'li Set Fiyatı: ${formatPrice(storeConfig.duoSetPrice)}`,
-        `Dolap linki veya sipariş bilgisi paylaşabilir misiniz?`
+        `Merhaba ${storeConfig.instagramHandle}`,
+        `FEVER PARFUMS 2'li Avantaj Seti sipariş vermek istiyorum:`,
+        `• Gündüz: ${dayP.name} (100 ml)`,
+        `• Gece: ${nightP.name} (100 ml)`,
+        `• Set Fiyatı: ${formatPrice(storeConfig.duoSetPrice)}`
       ].join('\n');
       copyToClipboard(msg, "2'li Set Instagram DM metni kopyalandı!");
     }
 
+    function buildCartSummaryText() {
+      const { grandTotal, shipping } = getCartTotals();
+      const lines = cart.map((i, idx) => `${idx + 1}. ${i.title} (${i.subtitle}) × ${i.qty} = ${formatPrice(i.price * i.qty)}`);
+      return [
+        `Merhaba FEVER PARFUMS,`,
+        `Sepet sipariş özetim:`,
+        ...lines,
+        `Kargo: ${shipping === 0 ? 'Ücretsiz' : formatPrice(shipping)}`,
+        `Genel Toplam: ${formatPrice(grandTotal)}`
+      ].join('\n');
+    }
+
+    function wpCartOrder() {
+      if (cart.length === 0) { showToast('Sepetiniz boş. Önce ürün ekleyin.'); return; }
+      openWhatsAppChat(buildCartSummaryText());
+    }
+
     function copyCartDm() {
+      if (cart.length === 0) { showToast('Sepetiniz boş. Önce ürün ekleyin.'); return; }
+      copyToClipboard(buildCartSummaryText(), 'Sepet sipariş metni panoya kopyalandı!');
+    }
+
+    // ==================== QUICK ORDER SECTION (ON PAGE) ====================
+    function populateQuickOrderProducts() {
+      const select = document.getElementById('qoProduct');
+      const opts = storeConfig.products.map(p => `<option value="single:${p.id}">${p.name} (100 ml) — ${formatPrice(p.price)}</option>`);
+      opts.push(`<option value="duo">2'li Avantaj Seti (Gündüz + Gece • 2 × 100 ml) — ${formatPrice(storeConfig.duoSetPrice)}</option>`);
+      select.innerHTML = opts.join('');
+      updateQuickOrderTotal();
+    }
+
+    function updateQuickOrderTotal() {
+      const val = document.getElementById('qoProduct').value;
+      const qty = Math.max(1, Number(document.getElementById('qoQty').value) || 1);
+      let unitPrice = Number(storeConfig.duoSetPrice);
+      if (val.startsWith('single:')) {
+        const pid = val.replace('single:', '');
+        const p = storeConfig.products.find(x => x.id === pid);
+        if (p) unitPrice = Number(p.price);
+      }
+      document.getElementById('qoTotalPreview').textContent = formatPrice(unitPrice * qty);
+    }
+
+    function prefillQuickOrderForm() {
+      const user = getCurrentUser();
+      if (!user) return;
+      const n = document.getElementById('qoName');
+      const ph = document.getElementById('qoPhone');
+      const ad = document.getElementById('qoAddress');
+      if (n && !n.value) n.value = user.name || '';
+      if (ph && !ph.value) ph.value = user.phone || '';
+      if (ad && !ad.value) ad.value = user.address || '';
+    }
+
+    function createOrderRecord({ items, total, shipping, customer, payment, note }) {
+      const code = `FVR-${new Date().getFullYear().toString().slice(-2)}${Math.floor(10000 + Math.random() * 90000)}`;
+      const order = {
+        code,
+        date: new Date().toLocaleString('tr-TR'),
+        email: currentUserEmail || customer.email || '',
+        customer,
+        payment,
+        note: note || '',
+        items,
+        shipping,
+        total,
+        status: 'Alındı • Onay Bekliyor'
+      };
+      orders.unshift(order);
+      saveOrders();
+      return order;
+    }
+
+    function formatOrderMessage(order) {
+      const itemLines = order.items.map((i, idx) => `${idx + 1}. ${i.title} (${i.subtitle}) × ${i.qty} = ${formatPrice(i.price * i.qty)}`);
+      return [
+        `FEVER PARFUMS SİPARİŞ ONAYI (#${order.code})`,
+        `------------------------`,
+        ...itemLines,
+        `Kargo: ${order.shipping === 0 ? 'Ücretsiz' : formatPrice(order.shipping)}`,
+        `Toplam Tutar: ${formatPrice(order.total)}`,
+        `Ödeme Yöntemi: ${order.payment}`,
+        `------------------------`,
+        `Alıcı: ${order.customer.name}`,
+        `Telefon: ${order.customer.phone}`,
+        `Adres: ${order.customer.address}`,
+        order.note ? `Not: ${order.note}` : ''
+      ].filter(Boolean).join('\n');
+    }
+
+    // ==================== CHECKOUT MODAL ====================
+    window.openCheckoutModal = function() {
       if (cart.length === 0) {
         showToast('Sepetiniz boş. Önce ürün ekleyin.');
         return;
       }
-      const total = cart.reduce((acc, i) => acc + i.price * i.qty, 0);
-      const lines = cart.map((i, idx) => `${idx + 1}. ${i.title} (${i.subtitle}) × ${i.qty} = ${formatPrice(i.price * i.qty)}`);
-      const msg = [
-        `Merhaba ${storeConfig.instagramHandle} ✨`,
-        `FEVER PARFUMS sepet sipariş özetim:`,
-        ...lines,
-        `------------------------`,
-        `Genel Toplam: ${formatPrice(total)}`,
-        `Sipariş / Dolap linki için dönüşünüzü rica ederim.`
-      ].join('\n');
-      copyToClipboard(msg, 'Sepet sipariş metni panoya kopyalandı!');
+      closeCartDrawer();
+      const user = getCurrentUser();
+      const { subtotal, shipping, grandTotal } = getCartTotals();
+
+      document.getElementById('checkoutModalBody').innerHTML = `
+        <form id="checkoutForm" class="space-y-5">
+          <div class="rounded-2xl bg-porcelain-100 border border-gold-400/35 p-4 space-y-2">
+            <p class="font-display text-xs font-bold uppercase tracking-[0.2em] text-obsidian-900">Sipariş Özeti</p>
+            <div class="space-y-1.5 text-xs text-obsidian-700">
+              ${cart.map(i => `
+                <div class="flex justify-between gap-2">
+                  <span>${i.title} <span class="text-obsidian-500">(${i.subtitle}) × ${i.qty}</span></span>
+                  <span class="font-semibold">${formatPrice(i.price * i.qty)}</span>
+                </div>
+              `).join('')}
+            </div>
+            <div class="pt-2 border-t border-gold-400/25 flex justify-between text-xs text-obsidian-600">
+              <span>Kargo</span>
+              <span class="font-semibold ${shipping === 0 ? 'text-emerald-700' : ''}">${shipping === 0 ? 'Ücretsiz' : formatPrice(shipping)}</span>
+            </div>
+            <div class="flex justify-between items-baseline pt-1">
+              <span class="font-display text-sm font-bold uppercase text-obsidian-900">Ödenecek Tutar</span>
+              <span class="font-display text-2xl font-bold text-obsidian-900">${formatPrice(grandTotal)}</span>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-obsidian-700 mb-1">Ad Soyad *</label>
+              <input id="chkName" type="text" required value="${user?.name || ''}" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" placeholder="Adınız Soyadınız" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-obsidian-700 mb-1">Telefon (WhatsApp) *</label>
+              <input id="chkPhone" type="tel" required value="${user?.phone || ''}" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" placeholder="05XX XXX XX XX" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-obsidian-700 mb-1">Teslimat Adresi *</label>
+            <textarea id="chkAddress" rows="2" required class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" placeholder="Mahalle, sokak, daire no, ilçe / il...">${user?.address || ''}</textarea>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-obsidian-700 mb-1">Ödeme Yöntemi</label>
+              <select id="chkPayment" class="w-full rounded-xl border border-gold-400/45 bg-porcelain-100 px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600">
+                <option value="Kapıda Ödeme (Nakit / Kart)">Kapıda Ödeme (Nakit / Kart)</option>
+                <option value="Havale / EFT">Havale / EFT</option>
+                <option value="WhatsApp Onaylı Ödeme">WhatsApp Onaylı Ödeme</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-obsidian-700 mb-1">Sipariş Notu (Opsiyonel)</label>
+              <input id="chkNote" type="text" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm focus:outline-none focus:border-gold-600" placeholder="Hediye paketi vb." />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-gold w-full py-4 rounded-full text-xs">
+            Siparişi Onayla &amp; Oluştur (${formatPrice(grandTotal)})
+          </button>
+        </form>
+      `;
+
+      document.getElementById('checkoutForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const order = createOrderRecord({
+          items: structuredClone(cart),
+          total: grandTotal,
+          shipping,
+          payment: document.getElementById('chkPayment').value,
+          note: document.getElementById('chkNote').value.trim(),
+          customer: {
+            name: document.getElementById('chkName').value.trim(),
+            phone: document.getElementById('chkPhone').value.trim(),
+            address: document.getElementById('chkAddress').value.trim()
+          }
+        });
+        cart = [];
+        saveCart();
+        renderCart();
+        renderOrderSuccessInModal(order);
+      });
+
+      const modal = document.getElementById('checkoutModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    };
+
+    function renderOrderSuccessInModal(order) {
+      const msg = formatOrderMessage(order);
+      document.getElementById('checkoutModalBody').innerHTML = `
+        <div class="text-center space-y-5 py-3">
+          <div class="w-16 h-16 mx-auto rounded-full gold-metallic-badge inline-flex items-center justify-center text-2xl font-bold">✓</div>
+          <div>
+            <p class="text-[11px] font-bold tracking-[0.25em] uppercase text-gold-600">Siparişiniz Oluşturuldu</p>
+            <h4 class="font-display text-2xl font-bold text-obsidian-900 mt-1">Sipariş No: #${order.code}</h4>
+            <p class="text-xs text-obsidian-500 mt-1">Siparişiniz kaydedildi. Hızlı kargo çıkışı için WhatsApp üzerinden tek tıkla onay gönderebilirsiniz.</p>
+          </div>
+
+          <pre class="text-left text-xs bg-porcelain-100 border border-gold-400/35 rounded-2xl p-4 whitespace-pre-wrap font-sans text-obsidian-800">${msg}</pre>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <button type="button" id="orderSuccessWpBtn" class="btn-whatsapp py-3.5 px-5 rounded-full text-xs">
+              WhatsApp'tan Siparişi Gönder
+            </button>
+            <button type="button" id="orderSuccessCopyBtn" class="btn-porcelain-gold py-3.5 px-5 rounded-full text-xs font-semibold uppercase tracking-wider">
+              Sipariş Özetini Kopyala
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('orderSuccessWpBtn').addEventListener('click', () => openWhatsAppChat(msg));
+      document.getElementById('orderSuccessCopyBtn').addEventListener('click', () => copyToClipboard(msg, 'Sipariş özeti kopyalandı!'));
+
+      const modal = document.getElementById('checkoutModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
     }
 
-    // ==================== ADMIN PANEL (FİYAT & LİNK GÜNCELLEME) ====================
+    function closeCheckoutModal() {
+      const modal = document.getElementById('checkoutModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // ==================== MEMBERSHIP / ACCOUNT MODAL ====================
+    window.openAccountModal = function(tab = 'login') {
+      const user = getCurrentUser();
+      const body = document.getElementById('accountModalBody');
+      const title = document.getElementById('accountModalTitle');
+
+      if (user) {
+        title.textContent = `Hoş Geldiniz, ${user.name}`;
+        const userOrders = orders.filter(o => !o.email || o.email.toLowerCase() === user.email.toLowerCase());
+        body.innerHTML = `
+          <div class="space-y-6">
+            <form id="profileUpdateForm" class="rounded-2xl bg-porcelain-100 border border-gold-400/35 p-5 space-y-4">
+              <div class="flex items-center justify-between">
+                <h4 class="font-display text-sm font-bold uppercase tracking-wider text-obsidian-900">Üyelik &amp; Teslimat Bilgilerim</h4>
+                <button type="button" id="logoutBtn" class="text-xs font-semibold text-red-600 hover:underline">Çıkış Yap</button>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-3.5">
+                <div>
+                  <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">Ad Soyad</label>
+                  <input id="profName" type="text" value="${user.name}" required class="w-full rounded-xl border border-gold-400/45 bg-white px-3 py-2 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">Telefon</label>
+                  <input id="profPhone" type="tel" value="${user.phone || ''}" class="w-full rounded-xl border border-gold-400/45 bg-white px-3 py-2 text-sm" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">Kayıtlı Teslimat Adresi</label>
+                <textarea id="profAddress" rows="2" class="w-full rounded-xl border border-gold-400/45 bg-white px-3 py-2 text-sm">${user.address || ''}</textarea>
+              </div>
+              <button type="submit" class="btn-gold px-5 py-2.5 rounded-full text-[11px]">Bilgilerimi Güncelle</button>
+            </form>
+
+            <div class="space-y-3">
+              <h4 class="font-display text-sm font-bold uppercase tracking-wider text-obsidian-900">Sipariş Geçmişim (${userOrders.length})</h4>
+              ${userOrders.length === 0 ? `
+                <p class="text-xs text-obsidian-500 rounded-2xl border border-gold-400/25 p-5 text-center">Henüz kayıtlı siparişiniz bulunmuyor.</p>
+              ` : userOrders.map(o => `
+                <div class="rounded-2xl border border-gold-400/35 bg-white p-4 space-y-2 text-xs">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-display font-bold text-obsidian-900">#${o.code}</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-porcelain-200 text-obsidian-700 font-semibold">${o.status}</span>
+                  </div>
+                  <p class="text-obsidian-500">${o.date} • ${o.payment}</p>
+                  <div class="pt-1 border-t border-gold-400/20 flex justify-between font-semibold text-obsidian-900">
+                    <span>${o.items.map(i => `${i.title} ×${i.qty}`).join(', ')}</span>
+                    <span>${formatPrice(o.total)}</span>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+
+        document.getElementById('profileUpdateForm').addEventListener('submit', e => {
+          e.preventDefault();
+          user.name = document.getElementById('profName').value.trim();
+          user.phone = document.getElementById('profPhone').value.trim();
+          user.address = document.getElementById('profAddress').value.trim();
+          saveUsers();
+          applyGlobalSettings();
+          showToast('Üyelik bilgileriniz güncellendi');
+        });
+
+        document.getElementById('logoutBtn').addEventListener('click', () => {
+          currentUserEmail = '';
+          localStorage.removeItem(STORAGE_KEY_SESSION);
+          applyGlobalSettings();
+          closeAccountModal();
+          showToast('Hesabınızdan çıkış yapıldı');
+        });
+      } else {
+        title.textContent = tab === 'register' ? 'Yeni Üyelik Oluştur' : 'Üye Girişi';
+        body.innerHTML = `
+          <div class="space-y-5">
+            <div class="grid grid-cols-2 gap-2 p-1 rounded-full bg-porcelain-200">
+              <button type="button" onclick="openAccountModal('login')" class="py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition ${tab === 'login' ? 'bg-white text-obsidian-900 shadow-sm' : 'text-obsidian-500'}">Giriş Yap</button>
+              <button type="button" onclick="openAccountModal('register')" class="py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition ${tab === 'register' ? 'bg-white text-obsidian-900 shadow-sm' : 'text-obsidian-500'}">Üye Ol</button>
+            </div>
+
+            ${tab === 'login' ? `
+              <form id="loginForm" class="space-y-4">
+                <div>
+                  <label class="block text-xs font-semibold text-obsidian-700 mb-1">E-posta Adresi *</label>
+                  <input id="loginEmail" type="email" required placeholder="ornek@mail.com" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-obsidian-700 mb-1">Şifre *</label>
+                  <input id="loginPass" type="password" required placeholder="••••••••" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm" />
+                </div>
+                <button type="submit" class="btn-gold w-full py-3.5 rounded-full text-xs">Giriş Yap</button>
+              </form>
+            ` : `
+              <form id="registerForm" class="space-y-4">
+                <div class="grid sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label class="block text-xs font-semibold text-obsidian-700 mb-1">Ad Soyad *</label>
+                    <input id="regName" type="text" required placeholder="Adınız Soyadınız" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-obsidian-700 mb-1">Telefon *</label>
+                    <input id="regPhone" type="tel" required placeholder="05XX XXX XX XX" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm" />
+                  </div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label class="block text-xs font-semibold text-obsidian-700 mb-1">E-posta *</label>
+                    <input id="regEmail" type="email" required placeholder="ornek@mail.com" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-obsidian-700 mb-1">Şifre *</label>
+                    <input id="regPass" type="password" minlength="4" required placeholder="En az 4 karakter" class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2.5 text-sm" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-obsidian-700 mb-1">Teslimat Adresi</label>
+                  <textarea id="regAddress" rows="2" placeholder="Hızlı siparişlerde otomatik dolması için adresiniz..." class="w-full rounded-xl border border-gold-400/45 px-3.5 py-2 text-sm"></textarea>
+                </div>
+                <button type="submit" class="btn-gold w-full py-3.5 rounded-full text-xs">Üyeliği Tamamla</button>
+              </form>
+            `}
+          </div>
+        `;
+
+        if (tab === 'login') {
+          document.getElementById('loginForm').addEventListener('submit', e => {
+            e.preventDefault();
+            const email = document.getElementById('loginEmail').value.trim().toLowerCase();
+            const pass = document.getElementById('loginPass').value;
+            const found = users.find(u => u.email.toLowerCase() === email && u.password === pass);
+            if (!found) { showToast('E-posta veya şifre hatalı'); return; }
+            currentUserEmail = found.email;
+            localStorage.setItem(STORAGE_KEY_SESSION, currentUserEmail);
+            applyGlobalSettings();
+            openAccountModal();
+            showToast(`Hoş geldiniz, ${found.name}!`);
+          });
+        } else {
+          document.getElementById('registerForm').addEventListener('submit', e => {
+            e.preventDefault();
+            const email = document.getElementById('regEmail').value.trim().toLowerCase();
+            if (users.some(u => u.email.toLowerCase() === email)) {
+              showToast('Bu e-posta zaten kayıtlı. Giriş yapabilirsiniz.');
+              return;
+            }
+            const newUser = {
+              name: document.getElementById('regName').value.trim(),
+              phone: document.getElementById('regPhone').value.trim(),
+              email,
+              password: document.getElementById('regPass').value,
+              address: document.getElementById('regAddress').value.trim()
+            };
+            users.push(newUser);
+            saveUsers();
+            currentUserEmail = email;
+            localStorage.setItem(STORAGE_KEY_SESSION, currentUserEmail);
+            applyGlobalSettings();
+            openAccountModal();
+            showToast('Üyeliğiniz oluşturuldu!');
+          });
+        }
+      }
+
+      const modal = document.getElementById('accountModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    };
+
+    function closeAccountModal() {
+      const modal = document.getElementById('accountModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // ==================== ADMIN PANEL ====================
     window.openAdminModal = function() {
-      document.getElementById('cfgDolapStore').value = storeConfig.dolapStoreUrl;
+      document.getElementById('cfgWhatsapp').value = storeConfig.whatsappNumber;
       document.getElementById('cfgInstagram').value = storeConfig.instagramHandle;
       document.getElementById('cfgDuoPrice').value = storeConfig.duoSetPrice;
+      document.getElementById('cfgFreeShipping').value = storeConfig.freeShippingThreshold;
       document.getElementById('cfgAnnouncement').value = storeConfig.announcementText;
 
       const wrap = document.getElementById('adminProductsContainer');
@@ -1450,15 +1974,14 @@
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2">
               <span class="w-3 h-3 rounded-full" style="background:${p.colorHex}"></span>
-              <span class="font-display text-sm font-bold text-obsidian-900">${p.name}</span>
-              <span class="text-xs text-obsidian-500">(${p.inspiration})</span>
+              <span class="font-display text-sm font-bold text-obsidian-900">${p.name} (100 ml)</span>
             </div>
             <label class="inline-flex items-center gap-2 text-xs font-semibold text-obsidian-700 cursor-pointer">
               <input type="checkbox" data-admin-stock="${idx}" ${p.inStock ? 'checked' : ''} class="accent-gold-600 w-4 h-4" />
               Stokta Var
             </label>
           </div>
-          <div class="grid sm:grid-cols-3 gap-3">
+          <div class="grid sm:grid-cols-2 gap-3">
             <div>
               <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">Satış Fiyatı (TL)</label>
               <input type="number" min="1" data-admin-price="${idx}" value="${p.price}" class="w-full rounded-xl border border-gold-400/45 bg-white px-3 py-2 text-sm" />
@@ -1467,18 +1990,14 @@
               <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">Liste / Eski Fiyat (TL)</label>
               <input type="number" min="0" data-admin-oldprice="${idx}" value="${p.oldPrice}" class="w-full rounded-xl border border-gold-400/45 bg-white px-3 py-2 text-sm" />
             </div>
-            <div>
-              <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">Dolap İlan Linki</label>
-              <input type="url" data-admin-dolap="${idx}" value="${p.dolapUrl}" class="w-full rounded-xl border border-gold-400/45 bg-white px-3 py-2 text-sm" placeholder="https://dolap.com/urun/..." />
-            </div>
           </div>
           <div class="grid sm:grid-cols-2 gap-3">
             <div>
-              <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">1. Fotoğraf (Stüdyo / Şişe Yolu veya URL)</label>
+              <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">1. Fotoğraf Yolu / URL</label>
               <input type="text" data-admin-img0="${idx}" value="${p.gallery[0]?.src || ''}" class="w-full rounded-xl border border-gold-400/45 bg-white px-3 py-2 text-xs" />
             </div>
             <div>
-              <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">2. Fotoğraf (Kutu / Nota Yolu veya URL)</label>
+              <label class="block text-[11px] font-semibold text-obsidian-600 mb-1">2. Fotoğraf Yolu / URL</label>
               <input type="text" data-admin-img1="${idx}" value="${p.gallery[1]?.src || ''}" class="w-full rounded-xl border border-gold-400/45 bg-white px-3 py-2 text-xs" />
             </div>
           </div>
@@ -1498,7 +2017,7 @@
       document.body.style.overflow = '';
     }
 
-    // ==================== EVENT BINDINGS ====================
+    // ==================== INIT & EVENT BINDINGS ====================
     document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('currentYear').textContent = new Date().getFullYear();
 
@@ -1518,39 +2037,82 @@
 
       // Modals & Drawers
       document.getElementById('closeProductModal').addEventListener('click', closeProductModal);
-      document.getElementById('productModal').addEventListener('click', e => {
-        if (e.target.id === 'productModal') closeProductModal();
-      });
+      document.getElementById('productModal').addEventListener('click', e => { if (e.target.id === 'productModal') closeProductModal(); });
 
       document.getElementById('openCartBtn').addEventListener('click', openCartDrawer);
       document.getElementById('closeCartBtn').addEventListener('click', closeCartDrawer);
-      document.getElementById('cartOverlay').addEventListener('click', e => {
-        if (e.target.id === 'cartOverlay') closeCartDrawer();
-      });
+      document.getElementById('cartOverlay').addEventListener('click', e => { if (e.target.id === 'cartOverlay') closeCartDrawer(); });
+
+      document.getElementById('openCheckoutFromCartBtn').addEventListener('click', openCheckoutModal);
+      document.getElementById('closeCheckoutModal').addEventListener('click', closeCheckoutModal);
+      document.getElementById('checkoutModal').addEventListener('click', e => { if (e.target.id === 'checkoutModal') closeCheckoutModal(); });
+
+      document.getElementById('openAccountBtn').addEventListener('click', () => openAccountModal('login'));
+      document.getElementById('closeAccountModal').addEventListener('click', closeAccountModal);
+      document.getElementById('accountModal').addEventListener('click', e => { if (e.target.id === 'accountModal') closeAccountModal(); });
 
       document.getElementById('openAdminBtn').addEventListener('click', openAdminModal);
       document.getElementById('closeAdminModal').addEventListener('click', closeAdminModal);
-      document.getElementById('adminModal').addEventListener('click', e => {
-        if (e.target.id === 'adminModal') closeAdminModal();
-      });
+      document.getElementById('adminModal').addEventListener('click', e => { if (e.target.id === 'adminModal') closeAdminModal(); });
 
-      // Duo & Cart DM Buttons
+      // Duo & Cart Buttons
       document.getElementById('addDuoToCartBtn').addEventListener('click', addDuoSetToCart);
+      document.getElementById('wpDuoOrderBtn').addEventListener('click', wpDuoOrder);
       document.getElementById('copyDuoDmBtn').addEventListener('click', copyDuoDm);
+      document.getElementById('wpCartOrderBtn').addEventListener('click', wpCartOrder);
       document.getElementById('copyCartDmBtn').addEventListener('click', copyCartDm);
+
+      // On-page Quick Order Form
+      document.getElementById('qoProduct').addEventListener('change', updateQuickOrderTotal);
+      document.getElementById('qoQty').addEventListener('input', updateQuickOrderTotal);
+      document.getElementById('quickOrderForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const val = document.getElementById('qoProduct').value;
+        const qty = Math.max(1, Number(document.getElementById('qoQty').value) || 1);
+        let item;
+        if (val === 'duo') {
+          const dayP = storeConfig.products.find(p => p.id === duoDayId) || storeConfig.products[1];
+          const nightP = storeConfig.products.find(p => p.id === duoNightId) || storeConfig.products[0];
+          item = {
+            title: "2'li Avantaj Seti (Gündüz + Gece)",
+            subtitle: `${dayP.name} (100 ml) + ${nightP.name} (100 ml)`,
+            price: Number(storeConfig.duoSetPrice),
+            qty
+          };
+        } else {
+          const pid = val.replace('single:', '');
+          const p = storeConfig.products.find(x => x.id === pid);
+          item = { title: p.name, subtitle: '100 ml', price: Number(p.price), qty };
+        }
+        const subtotal = item.price * qty;
+        const threshold = Number(storeConfig.freeShippingThreshold) || 1000;
+        const shipping = subtotal >= threshold ? 0 : (Number(storeConfig.shippingFee) || 79);
+        const order = createOrderRecord({
+          items: [item],
+          shipping,
+          total: subtotal + shipping,
+          payment: document.getElementById('qoPayment').value,
+          customer: {
+            name: document.getElementById('qoName').value.trim(),
+            phone: document.getElementById('qoPhone').value.trim(),
+            address: document.getElementById('qoAddress').value.trim()
+          }
+        });
+        renderOrderSuccessInModal(order);
+      });
 
       // Admin Form Save
       document.getElementById('adminForm').addEventListener('submit', e => {
         e.preventDefault();
-        storeConfig.dolapStoreUrl = document.getElementById('cfgDolapStore').value.trim() || 'https://dolap.com';
+        storeConfig.whatsappNumber = document.getElementById('cfgWhatsapp').value.trim() || '905000000000';
         storeConfig.instagramHandle = document.getElementById('cfgInstagram').value.trim() || '@fever.parfum';
         storeConfig.duoSetPrice = Number(document.getElementById('cfgDuoPrice').value) || 1290;
+        storeConfig.freeShippingThreshold = Number(document.getElementById('cfgFreeShipping').value) || 1000;
         storeConfig.announcementText = document.getElementById('cfgAnnouncement').value.trim() || DEFAULT_CONFIG.announcementText;
 
         storeConfig.products.forEach((p, idx) => {
           p.price = Number(document.querySelector(`[data-admin-price="${idx}"]`).value) || p.price;
           p.oldPrice = Number(document.querySelector(`[data-admin-oldprice="${idx}"]`).value) || 0;
-          p.dolapUrl = document.querySelector(`[data-admin-dolap="${idx}"]`).value.trim() || storeConfig.dolapStoreUrl;
           p.inStock = document.querySelector(`[data-admin-stock="${idx}"]`).checked;
           const img0 = document.querySelector(`[data-admin-img0="${idx}"]`).value.trim();
           const img1 = document.querySelector(`[data-admin-img1="${idx}"]`).value.trim();
@@ -1564,7 +2126,7 @@
         renderDuoBuilder();
         renderCart();
         closeAdminModal();
-        showToast('Fiyatlar, linkler ve görseller güncellendi!');
+        showToast('Mağaza ayarları güncellendi!');
       });
 
       document.getElementById('exportConfigBtn').addEventListener('click', () => {
@@ -1577,15 +2139,17 @@
         applyGlobalSettings();
         renderProducts();
         renderDuoBuilder();
+        renderCart();
         closeAdminModal();
         showToast('Varsayılan ayarlara dönüldü');
       });
 
-      // ESC to close overlays
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
           closeProductModal();
           closeCartDrawer();
+          closeCheckoutModal();
+          closeAccountModal();
           closeAdminModal();
         }
       });
